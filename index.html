@@ -700,9 +700,15 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
 <!-- HOME: stessa struttura del sito attuale -->
 <main id="view-home">
   <section class="hero" id="hero" aria-label="Caseitalia">
-    <figure class="on"><img src="img/attico-rivoli-1.webp" alt="Tetti di Rivoli con le Alpi"></figure>
-    <figure><img src="frames/poster.jpg" alt="Bifamiliare con giardino" loading="lazy"></figure>
-    <figure><img src="img/vendi.webp" alt="Villa con portico al tramonto" loading="lazy"></figure>
+    <figure class="on"><img src="img/h-torino-mole.webp" alt="La Mole Antonelliana di Torino al tramonto, con le Alpi" style="object-position:50% 22%" fetchpriority="high"></figure>
+    <figure><img data-src="img/h-roma-colosseo.webp" alt="Il Colosseo di Roma all'ora blu" style="object-position:50% 60%"></figure>
+    <figure><img data-src="img/h-firenze.webp" alt="Firenze, il Duomo e i tetti della città" style="object-position:50% 50%"></figure>
+    <figure><img data-src="img/h-venezia.webp" alt="Venezia, il Canal Grande di sera" style="object-position:50% 55%"></figure>
+    <figure><img data-src="img/h-positano.webp" alt="Positano sulla Costiera Amalfitana" style="object-position:60% 50%"></figure>
+    <figure><img data-src="img/h-milano-duomo.webp" alt="Il Duomo di Milano al tramonto" style="object-position:50% 60%"></figure>
+    <figure><img data-src="img/h-lago-como.webp" alt="Varenna sul Lago di Como" style="object-position:60% 50%"></figure>
+    <figure><img data-src="img/h-manarola.webp" alt="Manarola, Cinque Terre" style="object-position:55% 50%"></figure>
+    <figure><img data-src="img/h-torino-alpi.webp" alt="Torino e le Alpi viste dalla collina" style="object-position:50% 50%"></figure>
     <div class="motto"><div class="wrap"><blockquote>La casa, uno stile di vita.</blockquote><p>Le case cambiano, come cambia la nostra vita.</p></div></div>
     <div class="dots" id="dots"></div>
   </section>
@@ -1316,7 +1322,9 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   const figs = [...document.querySelectorAll('#hero figure')];
   let fi = 0, ftimer;
   $('dots').innerHTML = figs.map((_, k) => `<button type="button" aria-label="Foto ${k + 1}" aria-current="${k === 0}"></button>`).join('');
-  const showFig = (k) => { fi = (k + figs.length) % figs.length; figs.forEach((f, j) => f.classList.toggle('on', j === fi)); $('dots').querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-current', j === fi)); };
+  const loadFig = (k) => { const im = figs[(k + figs.length) % figs.length].querySelector('img'); if (im.dataset.src) { im.src = im.dataset.src; im.removeAttribute('data-src'); } };
+  const showFig = (k) => { fi = (k + figs.length) % figs.length; loadFig(fi); loadFig(fi + 1); figs.forEach((f, j) => f.classList.toggle('on', j === fi)); $('dots').querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-current', j === fi)); };
+  addEventListener('load', () => setTimeout(() => loadFig(1), 300));
   const autoFig = () => { clearInterval(ftimer); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) ftimer = setInterval(() => { if (route.cur === 'home') showFig(fi + 1); }, 4000); };
   $('dots').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { showFig([...b.parentNode.children].indexOf(b)); autoFig(); } });
   autoFig();

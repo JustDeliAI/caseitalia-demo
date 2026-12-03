@@ -700,15 +700,15 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
 <!-- HOME: stessa struttura del sito attuale -->
 <main id="view-home">
   <section class="hero" id="hero" aria-label="Caseitalia">
-    <figure class="on"><img src="img/h-torino-mole.webp" alt="La Mole Antonelliana di Torino al tramonto, con le Alpi" style="object-position:50% 22%" fetchpriority="high"></figure>
-    <figure><img data-src="img/h-roma-colosseo.webp" alt="Il Colosseo di Roma all'ora blu" style="object-position:50% 60%"></figure>
-    <figure><img data-src="img/h-firenze.webp" alt="Firenze, il Duomo e i tetti della città" style="object-position:50% 50%"></figure>
-    <figure><img data-src="img/h-venezia.webp" alt="Venezia, il Canal Grande di sera" style="object-position:50% 55%"></figure>
-    <figure><img data-src="img/h-positano.webp" alt="Positano sulla Costiera Amalfitana" style="object-position:60% 50%"></figure>
-    <figure><img data-src="img/h-milano-duomo.webp" alt="Il Duomo di Milano al tramonto" style="object-position:50% 60%"></figure>
-    <figure><img data-src="img/h-lago-como.webp" alt="Varenna sul Lago di Como" style="object-position:60% 50%"></figure>
-    <figure><img data-src="img/h-manarola.webp" alt="Manarola, Cinque Terre" style="object-position:55% 50%"></figure>
-    <figure><img data-src="img/h-torino-alpi.webp" alt="Torino e le Alpi viste dalla collina" style="object-position:50% 50%"></figure>
+    <figure class="on"><img src="img/h-torino-mole.webp" alt="La Mole Antonelliana di Torino al tramonto, con le Alpi" style="object-position:50% 60%" fetchpriority="high"></figure>
+    <figure><img data-src="img/h-roma-colosseo.webp" alt="Il Colosseo di Roma all'ora blu" style="object-position:40% 60%"></figure>
+    <figure><img data-src="img/h-firenze.webp" alt="Firenze, il Duomo e i tetti della città" style="object-position:68% 45%"></figure>
+    <figure><img data-src="img/h-venezia.webp" alt="Venezia, il Canal Grande di sera" style="object-position:62% 55%"></figure>
+    <figure><img data-src="img/h-positano.webp" alt="Positano sulla Costiera Amalfitana" style="object-position:65% 50%"></figure>
+    <figure><img data-src="img/h-milano-duomo.webp" alt="Il Duomo di Milano al tramonto" style="object-position:42% 65%"></figure>
+    <figure><img data-src="img/h-lago-como.webp" alt="Varenna sul Lago di Como" style="object-position:62% 50%"></figure>
+    <figure><img data-src="img/h-manarola.webp" alt="Manarola, Cinque Terre" style="object-position:45% 45%"></figure>
+    <figure><img data-src="img/h-torino-alpi.webp" alt="Torino e le Alpi viste dalla collina" style="object-position:50% 45%"></figure>
     <div class="motto"><div class="wrap"><blockquote>La casa, uno stile di vita.</blockquote><p>Le case cambiano, come cambia la nostra vita.</p></div></div>
     <div class="dots" id="dots"></div>
   </section>
@@ -1446,7 +1446,6 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
         <div class="who"><span class="pin" style="margin:0;flex:none;--c:${se.col}">${ic('pin')}</span><span><b>Agenzia ${esc(se.c)}</b><span>${esc(se.a)} · Tel. ${esc(se.t)}</span></span></div>
         <a class="btn wa" href="${waItem(i, 'Vorrei avere informazioni.')}" target="_blank" rel="noopener">${ic('wa')}Scrivi su WhatsApp</a>
         <button class="btn or" type="button" data-visit="${esc(i.s)}">${ic('cal')}Richiedi una visita</button>
-        <div class="qk">${['È ancora disponibile?', 'Mi mandate planimetria e altre foto?'].map((q) => `<a href="${waItem(i, q)}" target="_blank" rel="noopener">${esc(q)} ${ic('arrow')}</a>`).join('')}</div>
         <a class="btn" href="${tel(se.t)}">${ic('phone')}Chiama ${esc(se.t)}</a>
         ${heart(i, 'hl').replace('</button>', '<span class="lbl">' + (isSaved(i.s) ? 'Salvata' : 'Salva') + '</span></button>')}
       </aside></div>

@@ -285,7 +285,7 @@ html.vm-open{overflow:hidden}
 .st-side{position:relative}
 .st-side img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;box-shadow:0 18px 40px #1B2B3626}
 .st-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:-44px 18px 0;position:relative}
-.st-facts div{background:#fff;border-radius:14px;padding:14px;box-shadow:0 8px 24px #1B2B361f}
+.st-facts div{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#fff;border-radius:14px;padding:14px 10px;box-shadow:0 8px 24px #1B2B361f}
 .st-facts b{display:block;font-size:26px;font-weight:700;color:var(--blue);line-height:1.1}
 .st-facts div:nth-child(2) b{color:var(--green2)}.st-facts div:nth-child(3) b{color:var(--orange)}
 .st-facts span{display:block;font-size:13px;color:var(--soft);margin-top:4px;line-height:1.3}
@@ -328,7 +328,7 @@ html.vm-open{overflow:hidden}
 .agcard dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:18px 0 20px}
 .agcard dt{color:var(--mute);font-size:14px}.agcard dd{margin:0;font-weight:500}
 .agcard dd a{text-decoration:none}
-.agcard .ctas .btn{flex:1}
+.agcard .ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px}.agcard .ctas .btn{width:100%;padding:0 12px}.agcard .ctas .btn:last-child{grid-column:1/-1}
 .news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .nw{display:flex;flex-direction:column;padding:22px;border-radius:18px;background:#fff;box-shadow:0 2px 14px #1B2B3614;text-decoration:none;color:var(--ink);transition:transform .25s,box-shadow .25s;border-top:4px solid var(--c)}
 .nw:hover{transform:translateY(-3px);box-shadow:0 12px 30px #1B2B3622}
@@ -525,7 +525,8 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
 .lab{position:absolute;left:18px;top:18px;z-index:1;background:var(--c);color:#fff;border-radius:10px;padding:8px 14px;font-weight:900;font-size:14px;letter-spacing:.04em;box-shadow:0 6px 16px #0004;transform:rotate(-3deg);transition:transform .3s}
 .lab::after{content:"";position:absolute;left:22px;bottom:-8px;border:8px solid transparent;border-bottom:0;border-top-color:var(--c)}
 .sv:hover .lab{transform:rotate(0) translateY(-2px)}
-.lab.new::before{content:"Nuovo";position:absolute;right:-10px;top:-10px;padding:1px 7px;border-radius:5px;background:var(--orange);color:#fff;font-size:11px;letter-spacing:0;transform:rotate(6deg)}
+.lab.new{margin-right:30px}
+.lab.new::before{content:"Nuovo";position:absolute;right:-34px;top:-12px;padding:1px 7px;border-radius:5px;background:var(--orange);color:#fff;font-size:11px;letter-spacing:0;transform:rotate(6deg)}
 .svb{padding:22px 24px 24px}
 .svb h3{font-size:22px;font-weight:500;color:var(--ink)}
 .svb p{margin:10px 0 0;color:var(--soft);font-size:15px}
@@ -847,7 +848,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
       <div class="st-side reveal">
         <img src="img/tutela2.webp" alt="Soggiorno luminoso con vetrate sul giardino" loading="lazy">
         <div class="st-facts">
-          <div><b>2000</b><span>sul mercato dai primi anni 2000</span></div>
+          <div><b>25+</b><span>anni in attività</span></div>
           <div><b>4</b><span>agenzie: Rosta, Alpignano, Ivrea e Rivoli</span></div>
           <div><b>Gratis</b><span>la valutazione della tua casa, senza impegno</span></div>
         </div>

@@ -1421,11 +1421,11 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   $('subag').innerHTML = '<li><a href="#contatti">Contattaci</a></li>' + SEDI.map((s) => `<li><a href="#agenzia-${s.k}">${esc(s.c)}</a></li>`).join('');
   // Recensioni Google uniche di Caseitalia: mettere qui il link della scheda Google ufficiale, il link "scrivi una recensione" e voto/numero reali.
   // Voto: media pesata delle 4 schede Google (Rosta 4,9/96, Rivoli 4,7/38, Ivrea 4,9/36, Alpignano 4,8/21, controllate il 03/12/2026). Il link porta alla scheda di Rosta, la più recensita.
-  const GREV = { url: 'https://www.google.com/maps/place/?q=place_id:ChIJSZQufZJAiEcRrWAbRVqtCOk', write: 'https://search.google.com/local/writereview?placeid=ChIJSZQufZJAiEcRrWAbRVqtCOk', r: 4.8, n: 'oltre 190 recensioni' };
+  const GREV = { url: 'https://www.google.com/maps/place/?q=place_id:ChIJSZQufZJAiEcRrWAbRVqtCOk', write: 'https://search.google.com/local/writereview?placeid=ChIJSZQufZJAiEcRrWAbRVqtCOk', r: 4.8, n: null };
   const starsOf = (r) => `<span class="stars" aria-label="${String(r).replace('.', ',')} su 5">${[1, 2, 3, 4, 5].map((k) => `<svg class="i" style="${r >= k - 0.25 ? '' : r >= k - 0.75 ? 'opacity:.55' : 'opacity:.2'}"><use href="#i-star"/></svg>`).join('')}</span>`;
   $('grev').href = GREV.url;
   if (GREV.write) { $('gwrite').href = GREV.write; $('gwrite').hidden = false; }
-  if (GREV.r && GREV.n) { $('gscore').innerHTML = `<b>${GREV.r.toFixed(1).replace('.', ',')}</b><span>su 5 · ${typeof GREV.n === 'number' ? fmt(GREV.n) + ' recensioni' : esc(GREV.n)} su Google</span>`; $('gscore').hidden = false; }
+  if (GREV.r) { $('gscore').innerHTML = `<b>${GREV.r.toFixed(1).replace('.', ',')}</b><span>su 5 su Google${GREV.n ? ' · ' + (typeof GREV.n === 'number' ? fmt(GREV.n) + ' recensioni' : esc(GREV.n)) : ''}</span>`; $('gscore').hidden = false; }
   $('fgrid').insertAdjacentHTML('beforeend', SEDI.map((s) => `<div><h4>${esc(s.c)}</h4><p><a class="fm" href="${maps(s)}" target="_blank" rel="noopener">${esc(s.a)}</a></p><p>Tel. ${esc(s.t)}</p><p style="font-size:14px">${esc(s.m)}</p><p class="lg">P.IVA ${s.piva ? esc(s.piva) : 'da inserire'} · REA ${s.rea ? esc(s.rea) : 'da inserire'}</p></div>`).join(''));
   const generic = wa('Buongiorno, vi scrivo dal sito di Caseitalia.');
   ['waf', 'lwa'].forEach((id) => { const e = $(id); if (e) { e.href = generic; e.target = '_blank'; e.rel = 'noopener'; } });

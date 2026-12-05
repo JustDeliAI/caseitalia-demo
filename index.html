@@ -369,6 +369,7 @@ html.vm-open{overflow:hidden}
 .gscore{display:flex;align-items:center;gap:10px;margin-top:10px}
 .gscore b{font-size:30px;line-height:1}
 .gscore .stars svg{width:22px;height:22px}
+.gscore span{color:var(--soft);font-size:15px}
 .gact{display:flex;flex-wrap:wrap;gap:10px;position:relative;z-index:1}
 .gmark{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 18px 14px;border-radius:18px;background:#fff;box-shadow:0 4px 16px #0000001f}
 .gmark svg.g{width:40px;height:40px}
@@ -376,7 +377,7 @@ html.vm-open{overflow:hidden}
 .gmark .five svg{width:19px;height:19px}
 .gmark .hs{position:relative;display:inline-flex}
 .gmark .hs svg:first-child{color:#DADCE0}
-.gmark .hs svg+svg{position:absolute;left:0;top:0;clip-path:inset(0 50% 0 0)}
+.gmark .hs svg+svg{position:absolute;left:0;top:0;clip-path:inset(0 20% 0 0)}
 .stars{display:inline-flex;gap:2px;color:#F4B400;vertical-align:-3px}
 .stars svg{width:18px;height:18px}
 
@@ -755,7 +756,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
       <div class="sedi" id="sgrid"></div>
       <p class="hours">Lun-ven 9:00-12:30 / 15:00-19:00 · Sab 9:00-12:30</p>
       <div class="gbadge reveal" id="recensioni">
-        <div class="gmark" role="img" aria-label="Google, 4,5 stelle su 5"><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span class="five" aria-hidden="true"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><span class="hs"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span></span></div>
+        <div class="gmark" role="img" aria-label="Google, 4,8 stelle su 5"><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span class="five" aria-hidden="true"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><span class="hs"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span></span></div>
         <div><h2>Cosa dicono di Caseitalia</h2><p>Le opinioni vere dei nostri clienti, direttamente su Google.</p><div class="gscore" id="gscore" hidden></div></div>
         <div class="gact"><a class="btn pri" id="grev" href="#" target="_blank" rel="noopener">Leggi le recensioni</a><a class="btn" id="gwrite" href="#" target="_blank" rel="noopener" hidden>Lascia una recensione</a></div>
       </div>
@@ -1028,6 +1029,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
         </div>
         <button class="btn or" type="submit">Invia la richiesta</button>
         <p class="err" id="sellerr" role="alert" hidden>Compila tipologia, comune, nome e telefono e accetta l'informativa.</p>
+        <div class="ok" id="sellok" hidden></div>
       </form>
     </div>
   </div>
@@ -1150,6 +1152,33 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   const WA = '393478512005';
   const wa = (t) => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t);
 
+  // MODULI. Sul sito definitivo le richieste arrivano per email all'agenzia.
+  // web3: chiave Web3Forms (gratis, 250 invii al mese, senza allegati) per visite, contatti, richieste, vendi immobile.
+  // forminit: ID del modulo Forminit (gratis, 100 invii al mese, con allegati) per le candidature con il CV.
+  // Finché restano null, i moduli propongono l'invio su WhatsApp come nella bozza.
+  const FORMS = { web3: null, forminit: null };
+  const sendMail = async (subject, text, d) => {
+    if (!FORMS.web3) return null;
+    const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ access_key: FORMS.web3, subject, from_name: 'Sito Caseitalia', name: [d.nome, d.cognome].filter(Boolean).join(' '), email: d.mail || d.email || undefined, phone: d.tel || d.telefono || '', message: text, botcheck: '' }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || j.success === false) throw new Error('invio');
+    return true;
+  };
+  const sendCV = async (f, text, d) => {
+    if (!FORMS.forminit) return null;
+    const fd = new FormData();
+    fd.append('fi-sender-fullName', [d.nome, d.cognome].filter(Boolean).join(' '));
+    if (d.mail) fd.append('fi-sender-email', d.mail);
+    if (d.tel) fd.append('fi-sender-phone', d.tel);
+    fd.append('fi-text-candidatura', text);
+    if (f.cv.files[0]) fd.append('fi-file-cv', f.cv.files[0]);
+    const r = await fetch('https://forminit.com/f/' + FORMS.forminit, { method: 'POST', headers: { Accept: 'application/json' }, body: fd });
+    if (!r.ok) throw new Error('invio');
+    return true;
+  };
+  const busy = (f, on) => { const b = f.querySelector('[type="submit"]'); if (b) { b.disabled = on; b.style.opacity = on ? '.6' : ''; } };
+
   // Agenzie. piva/rea: dati del singolo ufficio da chiedere al titolare. r/n: voto e numero recensioni Google (null finché non si leggono su Maps).
   const SEDI = [
     { k: 'rosta', c: 'Rosta', a: 'Via Buttigliera Alta 15', t: '011 954 0967', m: 'rostasede@gmail.com', g: 'Caseitalia Sede di Rosta', id: 'ChIJSZQufZJAiEcRrWAbRVqtCOk', lat: 45.0683, lng: 7.4590, col: '#007EBC', piva: null, rea: null, r: null, n: null },
@@ -1196,8 +1225,9 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   const tel = (t) => 'tel:+39' + t.replace(/\s/g, '');
   const maps = (s) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(s.g) + '&query_place_id=' + s.id;
   const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
-  const waItem = (i, q) => wa(`Buongiorno, vi scrivo dal sito per l'immobile Rif. ${i.rif}: ${i.t} a ${i.c} (${eur(i)}). ${q}`);
+  const waItem = (i, q) => wa(`Buongiorno, vi scrivo dal sito per l'immobile Rif. ${i.rif}: ${i.t} ${aC(i.c)} (${eur(i)}). ${q}`);
   const plur = (n, a, b) => n + ' ' + (n === 1 ? a : b);
+  const aC = (c) => (/^[AEIOUaeiou]/.test(c) ? 'ad ' : 'a ') + c;
   const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
   // case salvate (restano su questo dispositivo)
@@ -1228,7 +1258,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   const row1 = (i) => `<ul class="fe"><li>${ic('rooms')}${i.l >= 5 ? '5+ locali' : plur(i.l, 'locale', 'locali')}</li><li>${ic('area')}${i.mq} m²</li><li>${ic('bath')}${plur(i.b, 'bagno', 'bagni')}</li><li>${ic('stairs')}Piano ${esc(i.pi)}</li></ul>`;
   const row2 = (i) => `<ul class="fe"><li class="${i.asc ? '' : 'no'}">${ic('lift')}${i.asc ? 'Ascensore' : 'No ascensore'}</li>${i.bal ? `<li>${ic('terrace')}${/terrazzo/i.test(i.bal) ? 'Terrazzo' : 'Balcone'}</li>` : ''}<li class="${i.can ? '' : 'no'}">${ic('cellar')}${i.can ? 'Cantina' : 'No cantina'}</li><li class="${i.box || i.pa ? '' : 'no'}">${ic('garage')}${i.box ? 'Box' : i.pa ? 'Posto auto' : 'No box'}</li></ul>`;
   const card = (i, o = {}) => `<article class="lc">
-    <div class="lph"><div class="ph"><div class="sc">${[1, 2, 3].map((n) => `<a href="#immobile-${esc(i.s)}" tabindex="-1"><img src="${ph(i, n)}" alt="${esc(i.t)} a ${esc(i.c)}, foto ${n}" loading="lazy" width="1200" height="900"></a>`).join('')}</div>
+    <div class="lph"><div class="ph"><div class="sc">${[1, 2, 3].map((n) => `<a href="#immobile-${esc(i.s)}" tabindex="-1"><img src="${ph(i, n)}" alt="${esc(i.t)} ${esc(aC(i.c))}, foto ${n}" loading="lazy" width="1200" height="900"></a>`).join('')}</div>
       <span class="cnt">1/3</span></div>
       <div class="thumbs">${[1, 2, 3].map((n) => `<img src="${ph(i, n)}" alt="" loading="lazy" data-th="${n - 1}">`).join('')}</div></div>
     <div class="lbd">
@@ -1241,8 +1271,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     </div></article>`;
 
 
-  // "Richiedi una visita". VISITA_URL: indirizzo del servizio che manda la richiesta per email all'agenzia (da attivare in produzione).
-  const VISITA_URL = null;
+  // "Richiedi una visita": con FORMS.web3 la richiesta arriva per email all'agenzia.
   const vm = { el: $('vm'), f: $('vmf'), i: null, step: 1, last: null };
   const GG = ['Dom', 'Lun', 'Mar', 'Mer', 'Gio', 'Ven', 'Sab'], MM = ['Gen', 'Feb', 'Mar', 'Apr', 'Mag', 'Giu', 'Lug', 'Ago', 'Set', 'Ott', 'Nov', 'Dic'];
   const GGL = ['domenica', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato'], MML = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
@@ -1310,12 +1339,15 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     const d = new FormData(vm.f), err = $('vmerr');
     const bad = !String(d.get('nome') || '').trim() ? 'Scrivi nome e cognome.' : String(d.get('telefono') || '').replace(/\D/g, '').length < 8 ? 'Controlla il numero di telefono.' : (d.get('email') && !/^\S+@\S+\.\S+$/.test(d.get('email'))) ? "Controlla l'indirizzo email." : !d.get('privacy') ? "Serve il consenso sulla privacy per ricontattarti." : '';
     if (bad) { err.textContent = bad; err.hidden = false; err.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return; }
-    if (VISITA_URL) { try { $('vmnext').disabled = true; const r = await fetch(VISITA_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ subject: 'Richiesta visita ' + vm.i.rif, message: vText(), ...Object.fromEntries(d), giorni: vSel('giorno').join(', '), fasce: vSel('fascia').join(', ') }) }); if (!r.ok) throw 0; } catch (x) { err.textContent = "Non siamo riusciti a inviare la richiesta. Riprova o scrivici su WhatsApp."; err.hidden = false; $('vmnext').disabled = false; return; } $('vmnext').disabled = false; }
+    let sent = null;
+    try { $('vmnext').disabled = true; sent = await sendMail('Richiesta visita ' + vm.i.rif + ' - ' + vm.i.c, vText(), Object.fromEntries(d)); } catch (x) { err.textContent = "Non siamo riusciti a inviare la richiesta. Riprova o scrivici su WhatsApp."; err.hidden = false; $('vmnext').disabled = false; return; }
+    $('vmnext').disabled = false;
     const se = SEDE[vm.i.sede];
     $('vmokt').textContent = `L'agenzia di ${se.c} ti richiama al ${d.get('telefono')} per confermare giorno e ora della visita.`;
     $('vmsum2').innerHTML = vRecap();
     $('vmwa').href = wa(vText());
-    vGo(3);
+    $('vmwa').hidden = !!sent;
+    vGo(3); if (sent) $('vmwa').hidden = true;
   });
 
   // HOME: foto con motto in dissolvenza
@@ -1388,14 +1420,15 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   document.querySelectorAll('[data-mini]').forEach((el) => (miniIO ? miniIO.observe(el) : miniMap(el)));
   $('subag').innerHTML = '<li><a href="#contatti">Contattaci</a></li>' + SEDI.map((s) => `<li><a href="#agenzia-${s.k}">${esc(s.c)}</a></li>`).join('');
   // Recensioni Google uniche di Caseitalia: mettere qui il link della scheda Google ufficiale, il link "scrivi una recensione" e voto/numero reali.
-  const GREV = { url: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Caseitalia Group'), write: null, r: null, n: null };
+  // Voto: media pesata delle 4 schede Google (Rosta 4,9/96, Rivoli 4,7/38, Ivrea 4,9/36, Alpignano 4,8/21, controllate il 03/12/2026). Il link porta alla scheda di Rosta, la più recensita.
+  const GREV = { url: 'https://www.google.com/maps/place/?q=place_id:ChIJSZQufZJAiEcRrWAbRVqtCOk', write: 'https://search.google.com/local/writereview?placeid=ChIJSZQufZJAiEcRrWAbRVqtCOk', r: 4.8, n: 'oltre 190 recensioni' };
   const starsOf = (r) => `<span class="stars" aria-label="${String(r).replace('.', ',')} su 5">${[1, 2, 3, 4, 5].map((k) => `<svg class="i" style="${r >= k - 0.25 ? '' : r >= k - 0.75 ? 'opacity:.55' : 'opacity:.2'}"><use href="#i-star"/></svg>`).join('')}</span>`;
   $('grev').href = GREV.url;
   if (GREV.write) { $('gwrite').href = GREV.write; $('gwrite').hidden = false; }
-  if (GREV.r && GREV.n) { $('gscore').innerHTML = `<b>${GREV.r.toFixed(1).replace('.', ',')}</b>${starsOf(GREV.r)}<span>${fmt(GREV.n)} recensioni</span>`; $('gscore').hidden = false; }
+  if (GREV.r && GREV.n) { $('gscore').innerHTML = `<b>${GREV.r.toFixed(1).replace('.', ',')}</b><span>su 5 · ${typeof GREV.n === 'number' ? fmt(GREV.n) + ' recensioni' : esc(GREV.n)} su Google</span>`; $('gscore').hidden = false; }
   $('fgrid').insertAdjacentHTML('beforeend', SEDI.map((s) => `<div><h4>${esc(s.c)}</h4><p><a class="fm" href="${maps(s)}" target="_blank" rel="noopener">${esc(s.a)}</a></p><p>Tel. ${esc(s.t)}</p><p style="font-size:14px">${esc(s.m)}</p><p class="lg">P.IVA ${s.piva ? esc(s.piva) : 'da inserire'} · REA ${s.rea ? esc(s.rea) : 'da inserire'}</p></div>`).join(''));
   const generic = wa('Buongiorno, vi scrivo dal sito di Caseitalia.');
-  ['waf', 'lwa'].forEach((id) => { $(id).href = generic; $(id).target = '_blank'; $(id).rel = 'noopener'; });
+  ['waf', 'lwa'].forEach((id) => { const e = $(id); if (e) { e.href = generic; e.target = '_blank'; e.rel = 'noopener'; } });
   $('archwa').href = wa("Buongiorno, vorrei parlare con l'architetto in sede di Caseitalia."); $('archwa').target = '_blank';
 
   // ELENCO
@@ -1543,7 +1576,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     MV.invalidateSize();
     const L2 = I.filter((i) => i.k === mk && (!mc || i.c === mc)); if (!L2.some((i) => i.s === msel)) msel = '';
     mLayer.clearLayers();
-    L2.forEach((i) => L.marker([i.lat, i.lng], { icon: pinIcon(i, msel === i.s), zIndexOffset: msel === i.s ? 1000 : 0, title: `${i.t} a ${i.c}, ${eur(i)}` }).on('click', () => { msel = i.s; drawMapView(false); $('msel').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }).addTo(mLayer));
+    L2.forEach((i) => L.marker([i.lat, i.lng], { icon: pinIcon(i, msel === i.s), zIndexOffset: msel === i.s ? 1000 : 0, title: `${i.t} ${aC(i.c)}, ${eur(i)}` }).on('click', () => { msel = i.s; drawMapView(false); $('msel').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }).addTo(mLayer));
     MV._home = () => { if (L2.length) MV.fitBounds(L2.map((i) => [i.lat, i.lng]), { padding: [60, 60], maxZoom: 15 }); else MV.fitBounds(ZONE); };
     if (fit) MV._home();
     $('mside').innerHTML = L2.map((i) => `<button class="mini${msel === i.s ? ' on' : ''}" type="button" data-pin="${esc(i.s)}"><img src="${ph(i, 1)}" alt="" loading="lazy"><span><b>${esc(eur(i))}</b>${esc(TIPI[i.y])} · ${esc(i.c)}<span>${i.mq} m² · ${plur(i.l, 'locale', 'locali')} · ${plur(i.b, 'bagno', 'bagni')}</span></span></button>`).join('') || '<p class="note">Nessun immobile in questa zona.</p>';
@@ -1572,7 +1605,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     NM.invalidateSize(); nLayer.clearLayers();
     L.marker([here.lat, here.lng], { icon: L.divIcon({ className: 'me', html: '<span title="Sei qui"></span>', iconSize: [0, 0] }), zIndexOffset: 2000 }).bindTooltip('Sei qui', { direction: 'top', offset: [0, -12] }).addTo(nLayer);
     if (vicini.length) L.circle([here.lat, here.lng], { radius: Math.max(1500, vicini[vicini.length - 1][1] * 1000 + 400), color: '#1A73E8', weight: 1.5, fillOpacity: .06, interactive: false }).addTo(nLayer);
-    show.forEach(([i]) => L.marker([i.lat, i.lng], { icon: pinIcon(i, false), title: `${i.t} a ${i.c}, ${eur(i)}` }).on('click', () => go('immobile-' + i.s)).addTo(nLayer));
+    show.forEach(([i]) => L.marker([i.lat, i.lng], { icon: pinIcon(i, false), title: `${i.t} ${aC(i.c)}, ${eur(i)}` }).on('click', () => go('immobile-' + i.s)).addTo(nLayer));
     const pts = [[here.lat, here.lng]].concat(show.map(([i]) => [i.lat, i.lng]));
     NM._home = () => NM.fitBounds(pts, { padding: [50, 50], maxZoom: 15 }); NM._home();
     $('ngrid').innerHTML = show.map(([i, d]) => card(i, { dist: d })).join('');
@@ -1600,6 +1633,12 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     if (!valid(f) || (!f.tel.value.trim() && !f.mail.value.trim())) { $('cerr').hidden = false; return; } $('cerr').hidden = true;
     const d = Object.fromEntries(new FormData(f)); const cv = f.cv.files[0];
     const msg = `Candidatura dal sito, Entra nel gruppo\nNome: ${d.nome} ${d.cognome}\nNato/a il ${d.nascita} a ${d.comune} (${d.prov})\nTelefono: ${d.tel || '-'}\nEmail: ${d.mail || '-'}\nContatto preferito: ${d.pref}${d.orari ? ', ' + d.orari : ''}\nTitolo di studio: ${d.studio}\nOccupazione: ${d.occ}\nEsperienza nel settore: ${d.esp}\nPatentino: ${d.pat}\nInformatica: ${d.pc}${d.come ? '\nCi ha conosciuti tramite: ' + d.come : ''}${d.note ? '\nNote: ' + d.note : ''}`;
+    if (FORMS.forminit) {
+      busy(f, true);
+      sendCV(f, msg, d).then(() => { busy(f, false); $('cok').hidden = false; $('cok').innerHTML = `<b style="font-size:18px">Grazie ${esc(d.nome)}, abbiamo ricevuto la tua candidatura.</b><p style="margin:8px 0 0">La leggiamo con attenzione e ti ricontattiamo noi.</p>`; f.querySelectorAll('input:not([type=checkbox]),select').forEach((x) => { if (x.type === 'file' || x.tagName === 'INPUT') x.value = ''; }); $('cok').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); })
+        .catch(() => { busy(f, false); $('cerr').textContent = 'Non siamo riusciti a inviare la candidatura. Riprova tra poco.'; $('cerr').hidden = false; });
+      return;
+    }
     $('cok').hidden = false;
     $('cok').innerHTML = `<b style="font-size:18px">Grazie ${esc(d.nome)}, abbiamo i tuoi dati.</b><p style="margin:8px 0 14px">Sul sito definitivo la candidatura arriva in agenzia per email${cv ? ' con il curriculum allegato' : ''}. In questa bozza puoi inviarla su WhatsApp.</p><a class="btn wa" href="${wa(msg)}" target="_blank" rel="noopener">${ic('wa')}Invia su WhatsApp</a>`;
   });
@@ -1607,7 +1646,9 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   $('sellform').addEventListener('submit', (e) => {
     e.preventDefault(); const f = e.target; if (!valid(f)) { $('sellerr').hidden = false; return; } $('sellerr').hidden = true;
     const d = Object.fromEntries(new FormData(f));
-    location.href = wa(`Proposta immobile dal sito\nContratto: ${d.contratto}\nTipologia: ${d.tipo}\nComune: ${d.comune}${d.mq ? '\nMetri quadri: ' + d.mq : ''}\nNome: ${d.nome}\nTelefono: ${d.tel}${d.note ? '\nNote: ' + d.note : ''}\nComunicazioni commerciali: ${d.mkt ? 'sì' : 'no'}`);
+    const msg = `Proposta immobile dal sito\nContratto: ${d.contratto}\nTipologia: ${d.tipo}\nComune: ${d.comune}${d.mq ? '\nMetri quadri: ' + d.mq : ''}\nNome: ${d.nome}\nTelefono: ${d.tel}${d.note ? '\nNote: ' + d.note : ''}\nComunicazioni commerciali: ${d.mkt ? 'sì' : 'no'}`;
+    if (!FORMS.web3) { location.href = wa(msg); return; }
+    submitTo(f, $('sellerr'), $('sellok'), d.nome, 'Vendi immobile: ' + d.tipo + ' a ' + d.comune, msg, 'proposta', d);
   });
 
 
@@ -1615,12 +1656,18 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   const TIPC = { 'Abitativo': ['Appartamento', 'Attico', 'Villa', 'Villa a schiera', 'Casa indipendente', 'Semindipendente', 'Loft'], 'Non abitativo': ['Locale commerciale', 'Ufficio', 'Capannone / Fondo', 'Garage / Posto auto'], 'Attività commerciale': ['Bar', 'Ristorante', 'Tabaccheria, edicola, giochi', 'Artigianale', 'Altro'], 'Terreni': ['Terreno edificabile', 'Terreno agricolo'] };
   const setTip = () => { $('rqtipo').innerHTML = TIPC[$('rqcat').value].map((t) => `<option>${esc(t)}</option>`).join(''); };
   $('rqcat').addEventListener('change', setTip); setTip();
-  const okBox = (box, nome, msg, what) => { box.hidden = false; box.innerHTML = `<b style="font-size:18px">Grazie ${esc(nome)}, abbiamo la tua ${what}.</b><p style="margin:8px 0 14px">Sul sito definitivo arriva in agenzia per email e ti ricontattiamo noi. In questa bozza puoi inviarla su WhatsApp.</p><a class="btn wa" href="${wa(msg)}" target="_blank" rel="noopener">${ic('wa')}Invia su WhatsApp</a>`; };
+  const okBox = (box, nome, msg, what, sent) => { box.hidden = false; box.innerHTML = sent ? `<b style="font-size:18px">Grazie ${esc(nome)}, abbiamo ricevuto la tua ${what}.</b><p style="margin:8px 0 0">Ti ricontattiamo al più presto. Se hai fretta, scrivici anche su <a href="${wa(msg)}" target="_blank" rel="noopener">WhatsApp</a>.</p>` : `<b style="font-size:18px">Grazie ${esc(nome)}, abbiamo la tua ${what}.</b><p style="margin:8px 0 14px">Sul sito definitivo arriva in agenzia per email e ti ricontattiamo noi. In questa bozza puoi inviarla su WhatsApp.</p><a class="btn wa" href="${wa(msg)}" target="_blank" rel="noopener">${ic('wa')}Invia su WhatsApp</a>`; };
+  // invio con conferma o errore; senza chiave ricade su WhatsApp
+  const submitTo = async (f, errEl, box, nome, subject, msg, what, d) => {
+    busy(f, true); let sent = null;
+    try { sent = await sendMail(subject, msg, d); } catch (x) { busy(f, false); errEl.textContent = 'Non siamo riusciti a inviare la richiesta. Riprova tra poco o scrivici su WhatsApp.'; errEl.hidden = false; return; }
+    busy(f, false); okBox(box, nome, msg, what, sent); if (sent) f.querySelectorAll('input:not([type=checkbox]):not([type=radio]),textarea').forEach((x) => (x.value = ''));
+    box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
   $('reqf').addEventListener('submit', (e) => {
     e.preventDefault(); const f = e.target; if (!valid(f)) { $('rqerr').hidden = false; return; } $('rqerr').hidden = true;
     const d = Object.fromEntries(new FormData(f));
-    okBox($('rqok'), d.nome, `Richiesta dal sito: ${d.scopo}\nNome: ${d.nome} ${d.cognome}\nTelefono: ${d.tel}${d.mail ? '\nEmail: ' + d.mail : ''}\nContratto: ${d.contratto}\nCategoria: ${d.cat}\nTipologia: ${d.tipo}${d.mq ? '\nSuperficie: ' + d.mq + ' m²' : ''}${d.prezzo ? '\nPrezzo indicativo: € ' + fmt(Number(d.prezzo)) : ''}\nZona: ${d.comune || '-'} (${d.prov})${d.note ? '\nNote: ' + d.note : ''}`, 'richiesta');
-    $('rqok').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    submitTo(f, $('rqerr'), $('rqok'), d.nome, 'Richiesta dal sito: ' + d.scopo, `Richiesta dal sito: ${d.scopo}\nNome: ${d.nome} ${d.cognome}\nTelefono: ${d.tel}${d.mail ? '\nEmail: ' + d.mail : ''}\nContratto: ${d.contratto}\nCategoria: ${d.cat}\nTipologia: ${d.tipo}${d.mq ? '\nSuperficie: ' + d.mq + ' m²' : ''}${d.prezzo ? '\nPrezzo indicativo: € ' + fmt(Number(d.prezzo)) : ''}\nZona: ${d.comune || '-'} (${d.prov})${d.note ? '\nNote: ' + d.note : ''}`, 'richiesta', d);
   });
   // CONTATTACI
   $('cagl').innerHTML = SEDI.map((s) => `<a href="#agenzia-${s.k}" style="--c:${s.col}"><b>${esc(s.c)}</b><span>${esc(s.a)}</span><span>Tel. ${esc(s.t)}</span></a>`).join('');
@@ -1628,7 +1675,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   $('conf').addEventListener('submit', (e) => {
     e.preventDefault(); const f = e.target; if (!valid(f)) { $('conerr').hidden = false; return; } $('conerr').hidden = true;
     const d = Object.fromEntries(new FormData(f));
-    okBox($('conok'), d.nome, `Messaggio dal sito\nNome: ${d.nome} ${d.cognome}\nTelefono: ${d.tel}${d.mail ? '\nEmail: ' + d.mail : ''}\nAgenzia: ${d.sede}\nMessaggio: ${d.msg}\nComunicazioni commerciali: ${d.mkt ? 'sì' : 'no'}`, 'richiesta');
+    submitTo(f, $('conerr'), $('conok'), d.nome, 'Messaggio dal sito per ' + d.sede, `Messaggio dal sito\nNome: ${d.nome} ${d.cognome}\nTelefono: ${d.tel}${d.mail ? '\nEmail: ' + d.mail : ''}\nAgenzia: ${d.sede}\nMessaggio: ${d.msg}\nComunicazioni commerciali: ${d.mkt ? 'sì' : 'no'}`, 'richiesta', d);
   });
   // AGENZIA SINGOLA: contatti, mappa e i suoi immobili
   const CELL = { rosta: '347 851 2005', rivoli: '347 851 2005' };
@@ -1639,7 +1686,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
       <div class="agcard"><h2>Caseitalia ${esc(se.c)}</h2><dl><dt>Indirizzo</dt><dd>${esc(se.a)}, ${esc(se.c)}</dd><dt>Telefono</dt><dd><a href="${tel(se.t)}">${esc(se.t)}</a></dd>${CELL[k] ? `<dt>Cellulare</dt><dd><a href="${tel(CELL[k])}">${esc(CELL[k])}</a></dd>` : ''}<dt>Email</dt><dd><a href="mailto:${esc(se.m)}">${esc(se.m)}</a></dd><dt>Orari</dt><dd>Lun-ven 9:00-12:30 / 15:00-19:00<br>Sab 9:00-12:30</dd></dl>
         <div class="ctas"><a class="btn pri" href="${tel(se.t)}">${ic('phone')}Chiama</a><a class="btn wa" href="${wa('Buongiorno, vi scrivo dal sito per l\'agenzia di ' + se.c + '.')}" target="_blank" rel="noopener">${ic('wa')}WhatsApp</a><a class="btn" href="${maps(se)}" target="_blank" rel="noopener">Come arrivare ${GO}</a></div></div>
       <a class="smap" href="${maps(se)}" target="_blank" rel="noopener" aria-label="Agenzia di ${esc(se.c)} su Google Maps"><div class="lf" data-mini="${k}" id="agmap"></div><span class="smk" aria-hidden="true"><svg class="pinbg" viewBox="0 0 24 24"><path d="M12 22.5s-8-7-8-12.8a8 8 0 0 1 16 0c0 5.8-8 12.8-8 12.8z"/></svg>${ic('house')}</span><span class="go">${ic('out', 'width:14px;height:14px')}Apri in Maps</span></a></div>
-      <div class="ttl" style="margin-top:60px"><h2>I nostri immobili a ${esc(se.c)} e dintorni</h2></div>
+      <div class="ttl" style="margin-top:60px"><h2>I nostri immobili ${esc(aC(se.c))} e dintorni</h2></div>
       ${mine.length ? `<div class="list">${mine.map((i) => card(i)).join('')}</div>` : `<div class="empty">Al momento questa agenzia non ha immobili online. <a href="#immobili">Guarda tutti gli immobili</a></div>`}`;
     requestAnimationFrame(() => miniMap($('agmap')));
   };

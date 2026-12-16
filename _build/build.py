@@ -48,7 +48,7 @@ s = re.sub(r'''(["'(])(img|js|frames)/''', r'\1/\2/', s)
 
 # ---------- privacy e cookie: pagine del sito, non più del vecchio dominio ----------
 rep('https://www.caseitaliagroup.com/ita/privacy-policy-lavora', '/privacy-candidature/')
-rep('https://www.caseitaliagroup.com/ita/privacy-policy', '/privacy/', 5)
+rep('https://www.caseitaliagroup.com/ita/privacy-policy', '/privacy/', 7)
 rep('https://cdn.ssd.it/cookie_law/main/info_cookies.php', '/cookie/')
 rep('<span>Bozza del nuovo sito: immobili e foto di esempio.</span>', '')
 

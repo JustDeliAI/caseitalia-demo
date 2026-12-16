@@ -1,8 +1,8 @@
   // ===== SITO DEFINITIVO: indirizzi veri per ogni pagina, titoli e anteprime per Google e WhatsApp =====
   const LIVE = __LIVE__; // false finché il sito non è sul dominio vero: Google non lo indicizza
   const SITE = 'https://www.caseitaliagroup.com';
-  const PATHS = { home: '/', immobili: '/immobili/', 'immobili-vendita': '/immobili/vendita/', 'immobili-affitto': '/immobili/affitto/', 'immobili-commerciali': '/immobili/commerciali/', 'immobili-prestigio': '/immobili/prestigio/', 'immobili-costruzioni': '/immobili/nuove-costruzioni/', comprare: '/comprare/', 'lascia-richiesta': '/lascia-una-richiesta/', contatti: '/contatti/', news: '/news/', eventi: '/eventi/', mappa: '/mappa/', intorno: '/intorno-a-te/', salvati: '/case-salvate/', servizi: '/servizi/', 'chi-siamo': '/chi-siamo/', 'entra-nel-gruppo': '/entra-nel-gruppo/', 'vendi-immobile': '/vendi-immobile/', privacy: '/privacy/', 'privacy-candidature': '/privacy-candidature/', cookie: '/cookie/' };
-  const ALIAS = { blog: 'news', vendere: 'vendi-immobile' };
+  const PATHS = { home: '/', immobili: '/immobili/', 'immobili-vendita': '/immobili/vendita/', 'immobili-affitto': '/immobili/affitto/', 'immobili-commerciali': '/immobili/commerciali/', 'immobili-prestigio': '/immobili/prestigio/', 'immobili-costruzioni': '/immobili/nuove-costruzioni/', 'immobili-off-market': '/immobili/off-market/', comprare: '/comprare/', 'lascia-richiesta': '/lascia-una-richiesta/', contatti: '/contatti/', news: '/news/', eventi: '/eventi/', mappa: '/mappa/', intorno: '/intorno-a-te/', salvati: '/case-salvate/', servizi: '/servizi/', 'chi-siamo': '/chi-siamo/', 'entra-nel-gruppo': '/entra-nel-gruppo/', 'vendi-immobile': '/vendi-immobile/', privacy: '/privacy/', 'privacy-candidature': '/privacy-candidature/', cookie: '/cookie/' };
+  const ALIAS = { blog: 'news', vendere: 'vendi-immobile', 'off-market': 'immobili-off-market' };
   const REV = Object.fromEntries(Object.entries(PATHS).map(([k, v]) => [v, k]));
   const keyPath = (h) => { h = ALIAS[h] || h; if (h.startsWith('immobile-')) return BY[h.slice(9)] ? '/immobile/' + h.slice(9) + '/' : null; if (h.startsWith('agenzia-') && SEDE[h.slice(8)]) return '/agenzie/' + h.slice(8) + '/'; return PATHS[h] || null; };
   const pathKey = (p) => { p = p.replace(/index\.html$/, ''); if (!p.endsWith('/')) p += '/'; let m; if ((m = p.match(/^\/immobile\/([^/]+)\/$/)) && BY[m[1]]) return 'immobile-' + m[1]; if ((m = p.match(/^\/agenzie\/([^/]+)\/$/)) && SEDE[m[1]]) return 'agenzia-' + m[1]; return REV[p] || '404'; };
@@ -19,6 +19,7 @@
     'immobili-commerciali': ['Immobili commerciali e attività · Caseitalia', 'Locali commerciali, negozi e attività avviate in vendita e in affitto con Caseitalia.'],
     'immobili-prestigio': ['Immobili di prestigio · Caseitalia', 'Ville, cascine e attici di pregio in vendita con Caseitalia nella zona ovest di Torino.'],
     'immobili-costruzioni': ['Nuove costruzioni · Caseitalia', 'Case di nuova costruzione in classe energetica alta, in vendita con Caseitalia.'],
+    'immobili-off-market': ['Immobili off market · Caseitalia', 'Case in vendita e in affitto in modo riservato, non pubblicate online: dicci cosa cerchi e le agenzie Caseitalia te le propongono per prime.'],
     comprare: ['Comprare casa · Caseitalia', 'Come Caseitalia ti accompagna nell’acquisto della casa, dalla ricerca al rogito.'],
     'lascia-richiesta': ['Lascia una richiesta · Caseitalia', 'Dicci che casa cerchi o che immobile vuoi vendere: ti ricontatta l’agenzia Caseitalia più vicina.'],
     contatti: ['Contatti · Caseitalia', 'Indirizzi, telefoni, email e orari delle agenzie Caseitalia di Rosta, Rivoli, Alpignano e Ivrea.'],

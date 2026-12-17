@@ -653,8 +653,16 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
 @media(max-height:1060px){.cbox{position:static}}
 @media(max-width:420px){.cf2{grid-template-columns:1fr}}
 .cf-priv{margin:0;font-size:12.5px;color:var(--mute)}
-.cf-sub{margin:-4px 0 0;font-size:14px;color:var(--soft)}
-#cbpa[aria-pressed=true]{background:#FFF4E8;border-color:var(--orange);color:var(--oranged)}
+.pa-row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:18px}
+.pa-row b{font-weight:500;color:var(--ink)}
+.pa-in{display:flex;align-items:center;gap:6px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;width:200px;flex:none}
+.pa-in span{color:var(--soft);font-weight:500}
+.pa-in input{border:0;min-height:44px;width:100%;padding:0;font:inherit;outline:0}
+.pa-in:focus-within{border-color:var(--blue)}
+.pa-diff{padding-top:16px;border-top:1px solid var(--line);color:var(--soft)}
+.pa-pc{padding:3px 8px;border-radius:6px;background:var(--ink);color:#fff;font-weight:700;font-size:14px}
+.pa-pc.on{background:var(--green2)}
+@media(max-width:480px){.pa-r2{flex-direction:column;align-items:stretch;gap:8px}.pa-in{width:auto}}
 /* planimetria */
 .plan{max-width:640px}
 .pl-tabs{display:inline-flex;padding:4px;border-radius:999px;background:var(--alt);margin-bottom:12px}
@@ -830,22 +838,22 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     </div>
     <div class="lbar"><span id="lcount"></span><span id="lq"></span><a class="btn sm" href="/mappa/"><svg class="i"><use href="#i-mapsearch"></use></svg>Vedi sulla mappa</a></div>
     <div class="list" id="lgrid"></div>
-    <a class="offb" id="loff" href="/immobili/off-market/"><span class="ico"><svg class="i"><use href="#i-lock"></use></svg></span><span><b>Immobili off market</b><span>Case in vendita in modo riservato, che non trovi online. Dicci cosa cerchi e te le proponiamo.</span></span><svg class="i"><use href="#i-arrow"></use></svg></a>
+    <a class="offb" id="loff" href="/immobili/off-market/"><span class="ico"><svg class="i"><use href="#i-lock"></use></svg></span><span><b>Immobili off market</b><span>Case non ancora pubblicate, senza foto o seguite con altre agenzie. Dicci cosa cerchi e te le proponiamo.</span></span><svg class="i"><use href="#i-arrow"></use></svg></a>
     <div class="empty" id="lempty" hidden="">Nessun immobile con questi filtri. Dicci cosa cerchi e ti avvisiamo noi.<br><a class="btn wa" id="lwa" href="https://wa.me/393478512005?text=Buongiorno%2C%20vi%20scrivo%20dal%20sito%20di%20Caseitalia." style="margin-top:16px" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"></use></svg>Scrivici su WhatsApp</a></div>
   </div>
 </main>
 
 <!-- SCHEDA -->
 <main id="view-item"><div class="wrap band" style="padding-top:26px" id="item">
-      <div class="dhead"><div><p class="rif" style="margin:0 0 6px"><a href="/immobili/" style="text-decoration:none;color:var(--blue)">‹ Torna agli immobili</a> · Rif. 001-ROSTA640</p><h1>Villa moderna in classe A</h1><p class="loc" style="margin:6px 0 0"><svg class="i" style="width:17px;height:17px"><use href="#i-pin"></use></svg>Rosta (TO)</p></div><div class="dpr"><b>€ 640.000</b><span>€ 2783/m²</span></div></div>
+      <div class="dhead"><div><p class="rif" style="margin:0 0 6px"><a href="/immobili/" style="text-decoration:none;color:var(--blue)">‹ Torna agli immobili</a></p><h1>Villa moderna in classe A</h1><p class="loc" style="margin:6px 0 0"><svg class="i" style="width:17px;height:17px"><use href="#i-pin"></use></svg>Rosta (TO)</p></div><div class="dpr"><b>€ 640.000</b><span>€ 2783/m²</span></div></div>
       <div class="dgrid"><div>
       <div class="mwrap" id="mos"><div class="mosaic"><button class="mb" type="button" data-ph="0" aria-label="Apri la foto 1"><img src="/img/villa-moderna-rosta-1.webp" alt="Villa moderna in classe A, foto 1" width="1200" height="900"></button><button class="mb" type="button" data-ph="1" aria-label="Apri la foto 2"><img src="/img/villa-moderna-rosta-2.webp" alt="Villa moderna in classe A, foto 2" width="1200" height="900"></button><button class="mb" type="button" data-ph="2" aria-label="Apri la foto 3"><img src="/img/villa-moderna-rosta-3.webp" alt="Villa moderna in classe A, foto 3" width="1200" height="900"></button></div><button class="allph" type="button" data-ph="0"><svg class="i" style="width:17px;height:17px"><use href="#i-photo"></use></svg>Vedi le 3 foto</button></div>
         <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><ul class="fbar"><li><svg class="i"><use href="#i-rooms"></use></svg><span><b>6</b><span>locali</span></span></li><li><svg class="i"><use href="#i-area"></use></svg><span><b>230 m²</b><span>superficie</span></span></li><li><svg class="i"><use href="#i-bed"></use></svg><span><b>4</b><span>camere</span></span></li><li><svg class="i"><use href="#i-bath"></use></svg><span><b>3</b><span>bagni</span></span></li><li><svg class="i"><use href="#i-stairs"></use></svg><span><b>Terra e 1°</b><span>piano</span></span></li><li class=""><svg class="i"><use href="#i-cellar"></use></svg><span><b>Sì</b><span>cantina</span></span></li><li class=""><svg class="i"><use href="#i-garage"></use></svg><span><b>Box doppio</b><span>garage</span></span></li></ul></div>
         <nav class="dnav" aria-label="Sezioni dell'annuncio"><a href="#" data-to="s-desc">Descrizione</a><a href="#" data-to="s-car">Caratteristiche</a><a href="#" data-to="s-plan">Planimetria</a><a href="#" data-to="s-costi">Costi</a><a href="#" data-to="s-en">Energia</a><a href="#" data-to="s-map">Mappa</a><a href="#" data-to="s-mut">Calcola mutuo</a></nav>
         <section class="sec" id="s-desc"><h2>Descrizione</h2><p>Una villa contemporanea di 230 m² su un lotto di 1.200 m² con vista sulle montagne. Grandi vetrate, sei locali, quattro camere e tre bagni, terrazzo di 40 m² e box doppio. Classe A4 con pompa di calore e fotovoltaico: consumi quasi a zero.</p></section>
-        <section class="sec" id="s-car"><h2>Caratteristiche</h2><dl class="kv"><div><dt>Tipologia</dt><dd>Villa</dd></div><div><dt>Contratto</dt><dd>Vendita</dd></div><div><dt>Riferimento</dt><dd>001-ROSTA640</dd></div><div><dt>Superficie</dt><dd>230 m²</dd></div><div><dt>Locali</dt><dd>6</dd></div><div><dt>Camere da letto</dt><dd>4</dd></div><div><dt>Bagni</dt><dd>3</dd></div><div><dt>Piano</dt><dd>Terra e 1°</dd></div><div><dt>Ascensore</dt><dd>No</dd></div><div><dt>Cantina</dt><dd>Sì</dd></div><div><dt>Box / garage</dt><dd>Box doppio</dd></div><div><dt>Posto auto</dt><dd>Sì</dd></div><div><dt>Balcone / terrazzo</dt><dd>Terrazzo 40 m²</dd></div><div><dt>Giardino</dt><dd>Privato 1.200 m²</dd></div><div><dt>Riscaldamento</dt><dd>Pompa di calore a pavimento</dd></div><div><dt>Climatizzazione</dt><dd>Sì</dd></div><div><dt>Arredato</dt><dd>No</dd></div><div><dt>Stato</dt><dd>Nuovo</dd></div><div><dt>Anno di costruzione</dt><dd>2023</dd></div></dl></section>
+        <section class="sec" id="s-car"><h2>Caratteristiche</h2><dl class="kv"><div><dt>Tipologia</dt><dd>Villa</dd></div><div><dt>Contratto</dt><dd>Vendita</dd></div><div><dt>Superficie</dt><dd>230 m²</dd></div><div><dt>Locali</dt><dd>6</dd></div><div><dt>Camere da letto</dt><dd>4</dd></div><div><dt>Bagni</dt><dd>3</dd></div><div><dt>Piano</dt><dd>Terra e 1°</dd></div><div><dt>Ascensore</dt><dd>No</dd></div><div><dt>Cantina</dt><dd>Sì</dd></div><div><dt>Box / garage</dt><dd>Box doppio</dd></div><div><dt>Posto auto</dt><dd>Sì</dd></div><div><dt>Balcone / terrazzo</dt><dd>Terrazzo 40 m²</dd></div><div><dt>Giardino</dt><dd>Privato 1.200 m²</dd></div><div><dt>Riscaldamento</dt><dd>Pompa di calore a pavimento</dd></div><div><dt>Climatizzazione</dt><dd>Sì</dd></div><div><dt>Arredato</dt><dd>No</dd></div><div><dt>Stato</dt><dd>Nuovo</dd></div><div><dt>Anno di costruzione</dt><dd>2023</dd></div></dl></section>
         <section class="sec" id="s-plan"><h2>Planimetria</h2><div class="plan" id="plan"><div class="pl-tabs" role="tablist"><button type="button" role="tab" data-pl="0" aria-selected="true">Piano terra</button><button type="button" role="tab" data-pl="1" aria-selected="false">Primo piano</button></div><button type="button" class="pl-f" aria-label="Ingrandisci la planimetria"><svg viewBox="0 0 640 420" role="img" aria-label="Planimetria"><rect x="14" y="14" width="612" height="392" fill="none" stroke="#1B2B36" stroke-width="7"></rect><rect x="14.0" y="14.0" width="612.0" height="203.3" fill="#fff" stroke="#1B2B36" stroke-width="3"></rect><text x="320.0" y="115.6" text-anchor="middle" font-size="20" fill="#1B2B36" font-weight="500">Soggiorno</text><text x="320.0" y="139.6" text-anchor="middle" font-size="19" fill="#6F7B84">60 m²</text><rect x="14.0" y="217.3" width="306.0" height="188.7" fill="#fff" stroke="#1B2B36" stroke-width="3"></rect><text x="167.0" y="311.6" text-anchor="middle" font-size="20" fill="#1B2B36" font-weight="500">Cucina</text><text x="167.0" y="335.6" text-anchor="middle" font-size="19" fill="#6F7B84">28 m²</text><rect x="320.0" y="217.3" width="164.8" height="188.7" fill="#F3F6F8" stroke="#1B2B36" stroke-width="3"></rect><text x="402.4" y="311.6" text-anchor="middle" font-size="20" fill="#1B2B36" font-weight="500">Ingresso</text><text x="402.4" y="335.6" text-anchor="middle" font-size="19" fill="#6F7B84">15 m²</text><rect x="484.8" y="217.3" width="141.2" height="188.7" fill="#E6F1F8" stroke="#1B2B36" stroke-width="3"></rect><text x="555.4" y="311.6" text-anchor="middle" font-size="20" fill="#1B2B36" font-weight="500">Bagno</text><text x="555.4" y="335.6" text-anchor="middle" font-size="19" fill="#6F7B84">13 m²</text></svg></button><button type="button" class="pl-f" aria-label="Ingrandisci la planimetria" hidden=""><svg viewBox="0 0 640 420" role="img" aria-label="Planimetria"><rect x="14" y="14" width="612" height="352" fill="none" stroke="#1B2B36" stroke-width="7"></rect><rect x="14.0" y="14.0" width="288.0" height="171.0" fill="#fff" stroke="#1B2B36" stroke-width="3"></rect><text x="158.0" y="99.5" text-anchor="middle" font-size="20" fill="#1B2B36" font-weight="500">Camera matrimoniale</text><text x="158.0" y="123.5" text-anchor="middle" font-size="19" fill="#6F7B84">26 m²</text><rect x="302.0" y="14.0" width="216.0" height="171.0" fill="#fff" stroke="#1B2B36" stroke-width="3"></rect><text x="410.0" y="99.5" text-anchor="middle" font-size="20" fill="#1B2B36" font-weight="500">Camera</text><text x="410.0" y="123.5" text-anchor="middle" font-size="19" fill="#6F7B84">20 m²</text><rect x="518.0" y="14.0" width="108.0" height="171.0" fill="#E6F1F8" stroke="#1B2B36" stroke-width="3"></rect><text x="572.0" y="99.5" text-anchor="middle" font-size="14" fill="#1B2B36" font-weight="500">Bagno 3</text><text x="572.0" y="117.5" text-anchor="middle" font-size="13" fill="#6F7B84">10 m²</text><rect x="14.0" y="185.0" width="204.0" height="181.0" fill="#fff" stroke="#1B2B36" stroke-width="3"></rect><text x="116.0" y="275.5" text-anchor="middle" font-size="20" fill="#1B2B36" font-weight="500">Camera</text><text x="116.0" y="299.5" text-anchor="middle" font-size="19" fill="#6F7B84">20 m²</text><rect x="218.0" y="185.0" width="204.0" height="181.0" fill="#fff" stroke="#1B2B36" stroke-width="3"></rect><text x="320.0" y="275.5" text-anchor="middle" font-size="20" fill="#1B2B36" font-weight="500">Camera</text><text x="320.0" y="299.5" text-anchor="middle" font-size="19" fill="#6F7B84">20 m²</text><rect x="422.0" y="185.0" width="102.0" height="181.0" fill="#E6F1F8" stroke="#1B2B36" stroke-width="3"></rect><text x="473.0" y="275.5" text-anchor="middle" font-size="14" fill="#1B2B36" font-weight="500">Bagno 2</text><text x="473.0" y="293.5" text-anchor="middle" font-size="13" fill="#6F7B84">10 m²</text><rect x="524.0" y="185.0" width="102.0" height="181.0" fill="#F3F6F8" stroke="#1B2B36" stroke-width="3"></rect><text x="575.0" y="275.5" text-anchor="middle" font-size="14" fill="#1B2B36" font-weight="500">Disimpegno</text><text x="575.0" y="293.5" text-anchor="middle" font-size="13" fill="#6F7B84">10 m²</text><rect x="54" y="374" width="336.6" height="28" fill="none" stroke="#1B2B36" stroke-width="1.5" stroke-dasharray="6 5"></rect><text x="222.3" y="393" text-anchor="middle" font-size="12" fill="#6F7B84">Terrazzo 40 m²</text></svg></button><p class="note" style="margin-top:8px">Planimetria indicativa, non in scala. Tocca per ingrandire.</p></div></section>
-        <section class="sec" id="s-costi"><h2>Costi</h2><dl class="kv"><div><dt>Prezzo</dt><dd>€ 640.000</dd></div><div><dt>Prezzo al m²</dt><dd>€ 2783/m²</dd></div><div><dt>Spese condominiali</dt><dd>Nessuna</dd></div><div><dt>Spese riscaldamento</dt><dd>Pompa di calore, a consumo</dd></div></dl></section>
+        <section class="sec" id="s-costi"><h2>Costi</h2><dl class="kv"><div><dt>Prezzo</dt><dd>€ 640.000</dd></div><div><dt>Prezzo al m²</dt><dd>€ 2783/m²</dd></div><div><dt>Spese condominiali</dt><dd>Nessuna</dd></div><div><dt>Spese riscaldamento</dt><dd>Pompa di calore, a consumo</dd></div></dl><p style="margin-top:14px"><button class="btn sm" type="button" data-pa="villa-moderna-rosta"><svg class="i"><use href="#i-euro2"></use></svg>Avviso prezzo</button></p></section>
         <section class="sec" id="s-en"><h2>Efficienza energetica</h2><p style="margin-bottom:12px">Classe A4 · 15 kWh/m² anno</p><div class="ens"><span class="on" style="background:#0E8A3E">A4</span><span class="" style="background:#2A9A3F">A3</span><span class="" style="background:#4CAB3E">A2</span><span class="" style="background:#73BB3C">A1</span><span class="" style="background:#A6C93A">B</span><span class="" style="background:#D3C82F">C</span><span class="" style="background:#F0B429">D</span><span class="" style="background:#EE8A25">E</span><span class="" style="background:#E25B22">F</span><span class="" style="background:#C8321F">G</span></div></section>
         <section class="sec" id="s-map"><h2>Mappa</h2><p style="margin-bottom:12px">Rosta. L'indirizzo esatto te lo diamo in agenzia.</p><div class="lmap sm" id="dmap"></div><p style="margin-top:12px"><a class="btn sm" href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=45.073800,7.456000" target="_blank" rel="noopener"><svg class="peg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="3.2" fill="#FBBC04" stroke="#B57F00" stroke-width="1"></circle><path d="M8.3 11c0-1.6 1.2-2.8 2.8-2.8h1.8c1.6 0 2.8 1.2 2.8 2.8v4.4h-1.7l-.7 6.3h-2.6l-.7-6.3H8.3z" fill="#FBBC04" stroke="#B57F00" stroke-width="1"></path></svg>Guarda la zona su Street View</a></p></section>
         <section class="sec" id="s-mut"><h2>Calcola mutuo</h2><div class="calc"><label class="f">Importo del mutuo (€)<input id="mi" type="number" inputmode="numeric" min="10000" step="1000" value="512000"></label><label class="f">Durata<select id="md"><option value="10">10 anni</option><option value="15">15 anni</option><option value="20">20 anni</option><option value="25" selected="">25 anni</option><option value="30">30 anni</option></select></label><label class="f">Tasso annuo (%)<input id="mt" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="3.2"></label></div><div class="rata"><span>Rata mensile indicativa</span><b id="mr">€ 2482/mese</b></div><p class="note" style="margin-top:8px">Calcolo indicativo. Per una proposta vera ti mettiamo in contatto con i nostri consulenti mutui.</p></section>
@@ -865,20 +873,12 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
         </form>
         <div class="cb-or"><span>oppure</span></div>
         <button class="btn or" type="button" data-visit="villa-moderna-rosta"><svg class="i"><use href="#i-cal"></use></svg>Richiedi visita</button>
+        <button class="btn" type="button" data-pa="villa-moderna-rosta"><svg class="i"><use href="#i-euro2"></use></svg>Avviso prezzo</button>
         <a class="btn wa" href="https://wa.me/393478512005?text=Buongiorno%2C%20vi%20scrivo%20dal%20sito%20per%20l'immobile%20Rif.%20001-ROSTA640%3A%20Villa%20moderna%20in%20classe%20A%20a%20Rosta%20(%E2%82%AC%20640.000).%20Vorrei%20avere%20informazioni." target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"></use></svg>Scrivi su WhatsApp</a>
-        <div class="cb-foot"><button class="hl" type="button" data-save="villa-moderna-rosta" aria-pressed="false" aria-label="Salva Villa moderna in classe A"><svg class="i"><use href="#i-heart"></use></svg><span class="lbl">Salva</span></button><button class="hl" type="button" id="cbshare"><svg class="i"><use href="#i-share"></use></svg><span class="lbl">Condividi</span></button><button class="hl" type="button" id="cbpa" aria-expanded="false" aria-controls="pform"><svg class="i"><use href="#i-bell"></use></svg><span class="lbl">Avviso prezzo</span></button></div>
-        <form class="cf pa" id="pform" novalidate="" hidden="">
-          <b class="cf-h">Avvisami se il prezzo cambia</b>
-          <p class="cf-sub">Ti scriviamo noi se il prezzo di questo immobile scende.</p>
-          <label class="f">Email<input name="email" type="email" autocomplete="email" required=""></label>
-          <button class="btn pri" type="submit"><svg class="i"><use href="#i-bell"></use></svg>Attiva l'avviso</button>
-          <p class="cf-priv">Attivando l'avviso accetti l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</p>
-          <p class="err" id="pferr" role="alert" hidden="">Scrivi un indirizzo email valido.</p>
-          <div class="ok" id="pfok" hidden=""></div>
-        </form>
-        <span class="cb-rif">Rif. 001-ROSTA640</span>
+        <div class="cb-foot"><button class="hl" type="button" data-save="villa-moderna-rosta" aria-pressed="false" aria-label="Salva Villa moderna in classe A"><svg class="i"><use href="#i-heart"></use></svg><span class="lbl">Salva</span></button><button class="hl" type="button" id="cbshare"><svg class="i"><use href="#i-share"></use></svg><span class="lbl">Condividi</span></button></div>
+
       </aside></div>
-      <a class="offb" style="margin-top:56px" href="/immobili/off-market/"><span class="ico"><svg class="i"><use href="#i-lock"></use></svg></span><span><b>Cerchi un immobile simile?</b><span>Non tutte le case sono online: alcuni proprietari vendono in modo riservato. Dicci cosa cerchi e ti proponiamo i nostri immobili off market.</span></span><svg class="i"><use href="#i-arrow"></use></svg></a>
+      <a class="offb" style="margin-top:56px" href="/immobili/off-market/"><span class="ico"><svg class="i"><use href="#i-lock"></use></svg></span><span><b>Cerchi un immobile simile?</b><span>Non tutte le case sono online: alcune non sono ancora pubblicate, non hanno foto o sono seguite con altre agenzie. Dicci cosa cerchi e te le proponiamo.</span></span><svg class="i"><use href="#i-arrow"></use></svg></a>
       <div class="ttl" style="margin-top:56px"><h2>Immobili simili</h2></div><div class="grid2"><article class="lc">
     <div class="lph"><div class="ph"><div class="sc"><a href="/immobile/trilocale-rosta/" tabindex="-1"><img src="/img/trilocale-rosta-1.webp" alt="Trilocale ristrutturato a Rosta, foto 1" loading="lazy" width="1200" height="900"></a><a href="/immobile/trilocale-rosta/" tabindex="-1"><img src="/img/trilocale-rosta-2.webp" alt="Trilocale ristrutturato a Rosta, foto 2" loading="lazy" width="1200" height="900"></a><a href="/immobile/trilocale-rosta/" tabindex="-1"><img src="/img/trilocale-rosta-3.webp" alt="Trilocale ristrutturato a Rosta, foto 3" loading="lazy" width="1200" height="900"></a></div>
       <span class="cnt">1/3</span></div>
@@ -1133,19 +1133,19 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
 <main id="view-offm" hidden="">
   <div class="banner" style="background-image:url(/img/villa-villarbasse-2.webp)"><div class="wrap"><h1>Immobili off market</h1><p class="crumbs"><a href="/">Home</a> › <a href="/immobili/">Immobili</a> › <span>Immobili off market</span></p></div></div>
   <div class="wrap band" style="padding-bottom:0">
-    <div class="ttl"><h2>Le case che non trovi online</h2><p>Alcuni proprietari preferiscono vendere in modo riservato: niente annunci sui portali, niente cartelli. Questi immobili li proponiamo solo a chi ci ha detto cosa cerca.</p></div>
+    <div class="ttl"><h2>Le case che non trovi online</h2><p>Oltre agli annunci pubblicati, conosciamo molti immobili che sul sito non ci sono ancora. Se ci dici cosa cerchi, te li proponiamo noi.</p></div>
     <div class="perks">
-      <div><span class="ico"><svg class="i"><use href="#i-lock"></use></svg></span><b>Accesso riservato</b><p>Ti proponiamo immobili in vendita e in affitto che non sono pubblicati da nessuna parte.</p></div>
-      <div><span class="ico"><svg class="i"><use href="#i-cal"></use></svg></span><b>Prima degli altri</b><p>Li vedi appena entrano in agenzia, spesso prima che arrivino sui portali.</p></div>
-      <div><span class="ico"><svg class="i"><use href="#i-pin"></use></svg></span><b>Chi conosce la zona</b><p>I nostri agenti di Rosta, Rivoli, Alpignano e Ivrea ti chiamano solo con le case adatte a te.</p></div>
+      <div><span class="ico"><svg class="i"><use href="#i-pen"></use></svg></span><b>Incarichi in arrivo</b><p>Case per cui stiamo per ricevere l'incarico di vendita: le conosciamo già, ma non sono ancora pubblicate.</p></div>
+      <div><span class="ico"><svg class="i"><use href="#i-house"></use></svg></span><b>Con altre agenzie</b><p>Immobili seguiti da agenzie con cui collaboriamo: te li facciamo vedere noi, senza che tu debba cercarli altrove.</p></div>
+      <div><span class="ico"><svg class="i"><use href="#i-photo"></use></svg></span><b>Senza foto</b><p>Case in vendita che non hanno ancora foto o annuncio online. E se quello che cerchi non c'è ancora, lo cerchiamo per te.</p></div>
     </div>
   </div>
   <div class="wrap band">
     <div class="sell offm">
       <div>
         <div class="ttl" style="text-align:left"><h2>Come funziona</h2></div>
-        <ol class="ofsteps"><li><b>Dicci cosa cerchi</b><span>Tipologia, zona e budget: bastano un minuto e il modulo qui accanto.</span></li><li><b>Entri nella nostra lista riservata</b><span>La tua ricerca arriva all'agenzia più vicina alla zona che ti interessa.</span></li><li><b>Ti chiamiamo noi</b><span>Quando entra un immobile off market adatto a te, te lo proponiamo prima di chiunque altro.</span></li></ol>
-        <p class="note" style="margin-top:22px">Hai un immobile e vuoi venderlo senza pubblicità? <a href="/vendi-immobile/">Proponilo in modo riservato</a>.</p>
+        <ol class="ofsteps"><li><b>Dicci cosa cerchi</b><span>Tipologia, zona e budget: bastano un minuto e il modulo qui accanto.</span></li><li><b>Cerchiamo tra gli off market</b><span>L'agenzia più vicina alla zona che ti interessa controlla gli immobili non pubblicati, anche con le agenzie con cui collabora.</span></li><li><b>Ti chiamiamo noi</b><span>Quando c'è un immobile adatto a te, te lo proponiamo prima che arrivi online.</span></li></ol>
+        <p class="note" style="margin-top:22px">Hai un immobile da vendere? <a href="/vendi-immobile/">Proponilo a noi</a>.</p>
       </div>
       <form class="box" id="offform" style="position:static" novalidate="">
         <h3 style="font-size:22px;font-weight:500;color:var(--blue)">Ricevi gli immobili off market</h3>
@@ -1158,10 +1158,10 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
           <label class="f">Nome e cognome<input name="nome" autocomplete="name" required=""></label>
           <label class="f">Telefono<input name="tel" type="tel" autocomplete="tel" required=""></label>
           <label class="f" style="grid-column:1/-1">Email<input name="mail" type="email" autocomplete="email"></label>
-          <label class="check"><input type="checkbox" name="privacy" required=""><span>Ho letto l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a> e acconsento a essere ricontattato con proposte di immobili.</span></label>
+          <p class="cf-priv" style="grid-column:1/-1">Inviando accetti l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</p>
         </div>
         <button class="btn or" type="submit">Voglio ricevere le proposte</button>
-        <p class="err" id="offerr" role="alert" hidden="">Compila tipologia, zona, nome e telefono e accetta l'informativa.</p>
+        <p class="err" id="offerr" role="alert" hidden="">Compila tipologia, zona, nome e telefono.</p>
         <div class="ok" id="offok" hidden=""></div>
       </form>
     </div>
@@ -1253,7 +1253,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
           <label class="f">Telefono *<input name="telefono" type="tel" inputmode="tel" autocomplete="tel" required=""></label>
           <label class="f full">Email<input name="email" type="email" autocomplete="email"></label>
           <label class="f full">Messaggio<textarea name="messaggio" id="vmmsg"></textarea></label>
-          <label class="check"><input type="checkbox" name="privacy" required=""><span>Ho letto l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a> e acconsento a essere ricontattato per questa richiesta.</span></label>
+          <p class="cf-priv" style="grid-column:1/-1">Inviando accetti l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</p>
         </div>
         <p class="vm-err" id="vmerr" hidden=""></p>
       </div>
@@ -1264,6 +1264,38 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
         <div class="vm-sum" id="vmsum2"></div>
       </div>
       <div class="vm-ft"><button class="btn" type="button" id="vmback" hidden="">Indietro</button><a class="lnk" id="vmwa" href="#" target="_blank" rel="noopener" hidden=""><svg class="i"><use href="#i-wa"></use></svg>Hai fretta? Scrivici su WhatsApp</a><span class="sp"></span><button class="btn or" type="submit" id="vmnext">Prosegui <svg class="i"><use href="#i-arrow"></use></svg></button></div>
+    </form>
+  </div>
+</div>
+<div class="vm" id="pa" hidden="">
+  <div class="vm-bg" data-pclose=""></div>
+  <div class="vm-d" role="dialog" aria-modal="true" aria-labelledby="pat" style="width:min(560px,100%)">
+    <div class="vm-h"><h2 id="pat">Avviso prezzo</h2><button class="vm-x" type="button" data-pclose="" aria-label="Chiudi"><svg class="i"><use href="#i-x"></use></svg></button></div>
+    <form class="vm-f" id="paf" novalidate="">
+      <div class="vm-b" data-ps="1">
+        <p style="margin:4px 0 0;color:var(--soft)">Ricevi un avviso se il prezzo scende e comunicalo all'agenzia, senza impegno.</p>
+        <div class="pa-row"><b>Prezzo di partenza</b><b id="pap0"></b></div>
+        <div class="pa-row pa-r2"><label for="pap"><b>Prezzo a cui saresti interessato</b></label><span class="pa-in"><span>€</span><input id="pap" name="prezzo" inputmode="numeric" autocomplete="off"></span></div>
+        <div class="pa-row pa-diff"><span>Differenza di prezzo</span><span class="pa-pc" id="papc">0%</span></div>
+        <p class="vm-err" id="paerr1" hidden="">Scrivi un prezzo più basso di quello di partenza.</p>
+        <div class="vm-info"><svg class="i"><use href="#i-info"></use></svg><p style="margin:0"><b>Non stai inviando un'offerta d'acquisto vincolante.</b> Indica il prezzo che ritieni adeguato per questo immobile: lo comunichiamo all'agenzia, che potrà contattarti se valuterà possibile una trattativa.</p></div>
+      </div>
+      <div class="vm-b" data-ps="2" hidden="">
+        <div class="vm-sum" id="pasum"></div>
+        <div class="vm-form">
+          <label class="f">Nome e cognome *<input name="nome" autocomplete="name" required=""></label>
+          <label class="f">Telefono *<input name="telefono" type="tel" inputmode="tel" autocomplete="tel" required=""></label>
+          <label class="f full">Email<input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <p class="cf-priv" style="margin-top:12px">Inviando accetti l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</p>
+        <p class="vm-err" id="paerr2" hidden=""></p>
+      </div>
+      <div class="vm-b vm-ok" data-ps="3" hidden="">
+        <div class="ck"><svg class="i"><use href="#i-check"></use></svg></div>
+        <h3>Avviso attivato</h3>
+        <p id="paokt"></p>
+      </div>
+      <div class="vm-ft"><button class="btn" type="button" id="paback" hidden="">Indietro</button><span class="sp"></span><button class="btn or" type="submit" id="panext">Prosegui</button></div>
     </form>
   </div>
 </div>
@@ -1433,7 +1465,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     }
     if (t.name === 'modo') $('vmmodo').textContent = t.value === 'Di persona' ? 'Ti accompagna in casa un nostro agente.' : 'Un agente ti mostra la casa dal vivo in videochiamata, su WhatsApp.';
   });
-  const vRecap = () => { const i = vm.i; return `<b>${esc(i.t)}, ${esc(i.c)}</b> · Rif. ${esc(i.rif)}<br>${esc(vSel('modo')[0])} · ${esc(vSel('giorno').join(', '))} · ${esc(vSel('fascia').map((f) => f === 'Qualsiasi' ? 'qualsiasi orario' : 'ore ' + f).join(', '))}`; };
+  const vRecap = () => { const i = vm.i; return `<b>${esc(i.t)}, ${esc(i.c)}</b><br>${esc(vSel('modo')[0])} · ${esc(vSel('giorno').join(', '))} · ${esc(vSel('fascia').map((f) => f === 'Qualsiasi' ? 'qualsiasi orario' : 'ore ' + f).join(', '))}`; };
   const vText = () => { const d = new FormData(vm.f), i = vm.i; return `Richiesta di visita dal sito\nImmobile: ${i.t}, ${i.c} (Rif. ${i.rif}, ${eur(i)})\nModalità: ${vSel('modo')[0]}\nGiorni: ${vSel('giorno').join(', ')}\nFasce: ${vSel('fascia').join(', ')}\nNome: ${d.get('nome') || ''}\nTelefono: ${d.get('telefono') || ''}${d.get('email') ? '\nEmail: ' + d.get('email') : ''}${d.get('messaggio') ? '\nMessaggio: ' + d.get('messaggio') : ''}`; };
   const vGo = (n) => {
     vm.step = n;
@@ -1450,7 +1482,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   const openVisit = (s) => {
     const i = BY[s]; if (!i) return; const se = SEDE[i.sede];
     vm.i = i; vm.last = document.activeElement; vm.f.reset(); vChips();
-    $('vmimm').innerHTML = `<img src="${ph(i, 1)}" alt=""><div><b>${esc(i.t)}, ${esc(i.c)}</b><span class="pr2">${eur(i)}</span><span>Agenzia di ${esc(se.c)} · Rif. ${esc(i.rif)}</span></div>`;
+    $('vmimm').innerHTML = `<img src="${ph(i, 1)}" alt=""><div><b>${esc(i.t)}, ${esc(i.c)}</b><span class="pr2">${eur(i)}</span><span>Agenzia di ${esc(se.c)}</span></div>`;
     $('vmag').textContent = 'agenzia di ' + se.c;
     $('vmmsg').value = 'Buongiorno, vorrei visitare questo immobile.';
     $('vmmodo').textContent = 'Ti accompagna in casa un nostro agente.';
@@ -1474,7 +1506,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     if (vm.step === 1) { vGo(2); return; }
     if (vm.step === 3) { closeVisit(); return; }
     const d = new FormData(vm.f), err = $('vmerr');
-    const bad = !String(d.get('nome') || '').trim() ? 'Scrivi nome e cognome.' : String(d.get('telefono') || '').replace(/\D/g, '').length < 8 ? 'Controlla il numero di telefono.' : (d.get('email') && !/^\S+@\S+\.\S+$/.test(d.get('email'))) ? "Controlla l'indirizzo email." : !d.get('privacy') ? "Serve il consenso sulla privacy per ricontattarti." : '';
+    const bad = !String(d.get('nome') || '').trim() ? 'Scrivi nome e cognome.' : String(d.get('telefono') || '').replace(/\D/g, '').length < 8 ? 'Controlla il numero di telefono.' : (d.get('email') && !/^\S+@\S+\.\S+$/.test(d.get('email'))) ? "Controlla l'indirizzo email." : '';
     if (bad) { err.textContent = bad; err.hidden = false; err.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return; }
     let sent = null;
     try { $('vmnext').disabled = true; sent = await sendMail('Richiesta visita ' + vm.i.rif + ' - ' + vm.i.c, vText(), Object.fromEntries(d)); } catch (x) { err.textContent = "Non siamo riusciti a inviare la richiesta. Riprova o scrivici su WhatsApp."; err.hidden = false; $('vmnext').disabled = false; return; }
@@ -1653,15 +1685,15 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     const pmq = i.k === 'vendita' ? '€ ' + fmt(Math.round(i.p / i.mq)) + '/m²' : '';
     const fb = [['rooms', i.l, i.l === 1 ? 'locale' : 'locali'], ['area', i.mq + ' m²', 'superficie'], ['bed', i.cam, i.cam === 1 ? 'camera' : 'camere'], ['bath', i.b, i.b === 1 ? 'bagno' : 'bagni'], ['stairs', i.pi, 'piano']];
     $('item').innerHTML = `
-      <div class="dhead"><div><p class="rif" style="margin:0 0 6px"><a href="#immobili" style="text-decoration:none;color:var(--blue)">‹ Torna agli immobili</a> · Rif. ${esc(i.rif)}</p><h1>${esc(i.t)}</h1><p class="loc" style="margin:6px 0 0">${ic('pin', 'width:17px;height:17px')}${esc(i.c)}${i.z ? ', ' + esc(i.z) : ''} (TO)</p></div><div class="dpr"><b>${eur(i)}</b>${pmq ? `<span>${pmq}</span>` : ''}</div></div>
+      <div class="dhead"><div><p class="rif" style="margin:0 0 6px"><a href="#immobili" style="text-decoration:none;color:var(--blue)">‹ Torna agli immobili</a></p><h1>${esc(i.t)}</h1><p class="loc" style="margin:6px 0 0">${ic('pin', 'width:17px;height:17px')}${esc(i.c)}${i.z ? ', ' + esc(i.z) : ''} (TO)</p></div><div class="dpr"><b>${eur(i)}</b>${pmq ? `<span>${pmq}</span>` : ''}</div></div>
       <div class="dgrid"><div>
       <div class="mwrap" id="mos"><div class="mosaic">${[1, 2, 3].map((n) => `<button class="mb" type="button" data-ph="${n - 1}" aria-label="Apri la foto ${n}"><img src="${ph(i, n)}" alt="${esc(i.t)}, foto ${n}" width="1200" height="900"></button>`).join('')}</div><button class="allph" type="button" data-ph="0">${ic('photo', 'width:17px;height:17px')}Vedi le 3 foto</button></div>
         <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><ul class="fbar">${fb.filter(([, b]) => b !== 0).map(([n, b, l]) => `<li>${ic(n)}<span><b>${esc(b)}</b><span>${esc(l)}</span></span></li>`).join('')}<li class="${i.can ? '' : 'no'}">${ic('cellar')}<span><b>${i.can ? 'Sì' : 'No'}</b><span>cantina</span></span></li><li class="${i.box || i.pa ? '' : 'no'}">${ic('garage')}<span><b>${esc(i.box || (i.pa ? 'Posto auto' : 'No'))}</b><span>garage</span></span></li></ul></div>
         <nav class="dnav" aria-label="Sezioni dell'annuncio"><a href="#" data-to="s-desc">Descrizione</a><a href="#" data-to="s-car">Caratteristiche</a><a href="#" data-to="s-plan">Planimetria</a><a href="#" data-to="s-costi">Costi</a><a href="#" data-to="s-en">Energia</a><a href="#" data-to="s-map">Mappa</a><a href="#" data-to="s-mut">Calcola mutuo</a></nav>
         <section class="sec" id="s-desc"><h2>Descrizione</h2><p>${esc(i.d)}</p></section>
-        <section class="sec" id="s-car"><h2>Caratteristiche</h2>${kv([['Tipologia', TIPI[i.y]], ['Contratto', i.k === 'vendita' ? 'Vendita' : 'Affitto'], ['Riferimento', i.rif], ['Superficie', i.mq + ' m²'], ['Locali', i.l], ['Camere da letto', i.cam], ['Bagni', i.b], ['Piano', i.pi], ['Ascensore', yn(i.asc)], ['Cantina', yn(i.can)], ['Box / garage', i.box || 'No'], ['Posto auto', yn(i.pa)], ['Balcone / terrazzo', i.bal || 'No'], ['Giardino', i.gia || 'No'], ['Riscaldamento', i.ris], ['Climatizzazione', yn(i.cli)], ['Arredato', i.arr], ['Stato', i.st], ['Anno di costruzione', i.an]])}</section>
+        <section class="sec" id="s-car"><h2>Caratteristiche</h2>${kv([['Tipologia', TIPI[i.y]], ['Contratto', i.k === 'vendita' ? 'Vendita' : 'Affitto'], ['Superficie', i.mq + ' m²'], ['Locali', i.l], ['Camere da letto', i.cam], ['Bagni', i.b], ['Piano', i.pi], ['Ascensore', yn(i.asc)], ['Cantina', yn(i.can)], ['Box / garage', i.box || 'No'], ['Posto auto', yn(i.pa)], ['Balcone / terrazzo', i.bal || 'No'], ['Giardino', i.gia || 'No'], ['Riscaldamento', i.ris], ['Climatizzazione', yn(i.cli)], ['Arredato', i.arr], ['Stato', i.st], ['Anno di costruzione', i.an]])}</section>
         <section class="sec" id="s-plan"><h2>Planimetria</h2>${planHTML(i)}</section>
-        <section class="sec" id="s-costi"><h2>Costi</h2>${kv([['Prezzo', eur(i)], ['Prezzo al m²', pmq], ['Spese condominiali', i.sp ? '€ ' + i.sp + '/mese' : 'Nessuna'], ['Spese riscaldamento', sRisc(i)]])}</section>
+        <section class="sec" id="s-costi"><h2>Costi</h2>${kv([['Prezzo', eur(i)], ['Prezzo al m²', pmq], ['Spese condominiali', i.sp ? '€ ' + i.sp + '/mese' : 'Nessuna'], ['Spese riscaldamento', sRisc(i)]])}${i.k === 'vendita' ? `<p style="margin-top:14px"><button class="btn sm" type="button" data-pa="${esc(i.s)}">${ic('euro2')}Avviso prezzo</button></p>` : ''}</section>
         <section class="sec" id="s-en"><h2>Efficienza energetica</h2><p style="margin-bottom:12px">Classe ${esc(i.e)} · ${i.ipe} kWh/m² anno</p><div class="ens">${CL.map(([c, col]) => `<span class="${c === i.e ? 'on' : ''}" style="background:${col}">${c}</span>`).join('')}</div></section>
         <section class="sec" id="s-map"><h2>Mappa</h2><p style="margin-bottom:12px">${esc(i.c)}${i.z ? ', zona ' + esc(i.z) : ''}. L'indirizzo esatto te lo diamo in agenzia.</p><div class="lmap sm" id="dmap"></div><p style="margin-top:12px"><a class="btn sm" href="${SV(i.lat, i.lng)}" target="_blank" rel="noopener">${PEG}Guarda la zona su Street View</a></p></section>
         ${i.k === 'vendita' ? `<section class="sec" id="s-mut"><h2>Calcola mutuo</h2><div class="calc"><label class="f">Importo del mutuo (€)<input id="mi" type="number" inputmode="numeric" min="10000" step="1000" value="${Math.round(i.p * 0.8 / 1000) * 1000}"></label><label class="f">Durata<select id="md"><option value="10">10 anni</option><option value="15">15 anni</option><option value="20">20 anni</option><option value="25" selected>25 anni</option><option value="30">30 anni</option></select></label><label class="f">Tasso annuo (%)<input id="mt" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="3.2"></label></div><div class="rata"><span>Rata mensile indicativa</span><b id="mr"></b></div><p class="note" style="margin-top:8px">Calcolo indicativo. Per una proposta vera ti mettiamo in contatto con i nostri consulenti mutui.</p></section>` : ''}
@@ -1681,20 +1713,12 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
         </form>
         <div class="cb-or"><span>oppure</span></div>
         <button class="btn or" type="button" data-visit="${esc(i.s)}">${ic('cal')}Richiedi visita</button>
+        ${i.k === 'vendita' ? `<button class="btn" type="button" data-pa="${esc(i.s)}">${ic('euro2')}Avviso prezzo</button>` : ''}
         <a class="btn wa" href="${waItem(i, 'Vorrei avere informazioni.')}" target="_blank" rel="noopener">${ic('wa')}Scrivi su WhatsApp</a>
-        <div class="cb-foot">${heart(i, 'hl').replace('</button>', '<span class="lbl">' + (isSaved(i.s) ? 'Salvata' : 'Salva') + '</span></button>')}<button class="hl" type="button" id="cbshare">${ic('share')}<span class="lbl">Condividi</span></button><button class="hl" type="button" id="cbpa" aria-expanded="false" aria-controls="pform">${ic('bell')}<span class="lbl">Avviso prezzo</span></button></div>
-        <form class="cf pa" id="pform" novalidate hidden>
-          <b class="cf-h">Avvisami se il prezzo cambia</b>
-          <p class="cf-sub">Ti scriviamo noi se il prezzo di questo immobile scende.</p>
-          <label class="f">Email<input name="email" type="email" autocomplete="email" required></label>
-          <button class="btn pri" type="submit">${ic('bell')}Attiva l'avviso</button>
-          <p class="cf-priv">Attivando l'avviso accetti l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</p>
-          <p class="err" id="pferr" role="alert" hidden>Scrivi un indirizzo email valido.</p>
-          <div class="ok" id="pfok" hidden></div>
-        </form>
-        <span class="cb-rif">Rif. ${esc(i.rif)}</span>
+        <div class="cb-foot">${heart(i, 'hl').replace('</button>', '<span class="lbl">' + (isSaved(i.s) ? 'Salvata' : 'Salva') + '</span></button>')}<button class="hl" type="button" id="cbshare">${ic('share')}<span class="lbl">Condividi</span></button></div>
+
       </aside></div>
-      <a class="offb" style="margin-top:56px" href="#immobili-off-market"><span class="ico">${ic('lock')}</span><span><b>Cerchi un immobile simile?</b><span>Non tutte le case sono online: alcuni proprietari vendono in modo riservato. Dicci cosa cerchi e ti proponiamo i nostri immobili off market.</span></span>${ic('arrow')}</a>
+      <a class="offb" style="margin-top:56px" href="#immobili-off-market"><span class="ico">${ic('lock')}</span><span><b>Cerchi un immobile simile?</b><span>Non tutte le case sono online: alcune non sono ancora pubblicate, non hanno foto o sono seguite con altre agenzie. Dicci cosa cerchi e te le proponiamo.</span></span>${ic('arrow')}</a>
       <div class="ttl" style="margin-top:56px"><h2>Immobili simili</h2></div><div class="grid2">${altri.map((x) => card(x)).join('')}</div>`;
     $('mbar').innerHTML = `${heart(i)}<a class="ab ic" href="${tel(se.t)}" aria-label="Chiama l'agenzia">${ic('phone')}</a><button class="ab" type="button" data-visit="${esc(i.s)}">${ic('cal')}Visita</button><a class="ab w" href="${waItem(i, 'Vorrei avere informazioni.')}" target="_blank" rel="noopener">${ic('wa')}WhatsApp</a>`;
     $('mos').addEventListener('click', (e) => { const b = e.target.closest('[data-ph]'); if (b) openLB(i, Number(b.dataset.ph)); });
@@ -1704,13 +1728,6 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     setTimeout(() => itemMap($('dmap'), i), 0);
     $('cbtel').addEventListener('click', (e) => { const b = e.currentTarget, t = b.dataset.tel; b.outerHTML = `<a class="btn" href="${tel(t)}">${ic('phone')}Chiama ${esc(t)}</a>`; }, { once: true });
     $('cbshare').addEventListener('click', async () => { const u = location.href, b = $('cbshare'); try { if (navigator.share) { await navigator.share({ title: i.t + ' ' + aC(i.c), url: u }); return; } await navigator.clipboard.writeText(u); b.querySelector('.lbl').textContent = 'Link copiato'; setTimeout(() => { b.querySelector('.lbl').textContent = 'Condividi'; }, 2200); } catch (x) {} });
-    $('cbpa').addEventListener('click', () => { const f = $('pform'), b = $('cbpa'); f.hidden = !f.hidden; b.setAttribute('aria-expanded', String(!f.hidden)); b.setAttribute('aria-pressed', String(!f.hidden)); if (!f.hidden) f.elements.email.focus(); });
-    $('pform').addEventListener('submit', (e) => {
-      e.preventDefault(); const f = e.target, d = Object.fromEntries(new FormData(f));
-      if (!/^\S+@\S+\.\S+$/.test(d.email || '')) { $('pferr').hidden = false; return; } $('pferr').hidden = true;
-      const msg = `Avviso prezzo dal sito\nImmobile: ${i.t}, ${i.c} (Rif. ${i.rif}, ${eur(i)})\nAvvisare se il prezzo scende: ${d.email}`;
-      submitTo(f, $('pferr'), $('pfok'), '', 'Avviso prezzo ' + i.rif + ' - ' + i.c, msg, 'richiesta di avviso', { nome: '', email: d.email });
-    });
     $('cform').addEventListener('submit', (e) => {
       e.preventDefault(); const f = e.target; if (!valid(f)) { $('cferr').hidden = false; return; } $('cferr').hidden = true;
       const d = Object.fromEntries(new FormData(f));
@@ -1898,6 +1915,36 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     const d = Object.fromEntries(new FormData(f));
     submitTo(f, $('rqerr'), $('rqok'), d.nome, 'Richiesta dal sito: ' + d.scopo, `Richiesta dal sito: ${d.scopo}\nNome: ${d.nome} ${d.cognome}\nTelefono: ${d.tel}${d.mail ? '\nEmail: ' + d.mail : ''}\nContratto: ${d.contratto}\nCategoria: ${d.cat}\nTipologia: ${d.tipo}${d.mq ? '\nSuperficie: ' + d.mq + ' m²' : ''}${d.prezzo ? '\nPrezzo indicativo: € ' + fmt(Number(d.prezzo)) : ''}\nZona: ${d.comune || '-'} (${d.prov})${d.note ? '\nNote: ' + d.note : ''}`, 'richiesta', d);
   });
+
+  // AVVISO PREZZO, come su immobiliare.it: prezzo desiderato, poi contatti
+  const pa = { el: $('pa'), f: $('paf'), i: null, step: 1, last: null };
+  const paNum = () => Number(String($('pap').value).replace(/\D/g, '')) || 0;
+  const paDiff = () => { const v = paNum(), p0 = pa.i.p; const d = v && v < p0 ? Math.round((p0 - v) / p0 * 100) : 0; $('papc').textContent = d ? '-' + d + '%' : '0%'; $('papc').classList.toggle('on', !!d); };
+  const paGo = (n) => {
+    pa.step = n; pa.el.querySelectorAll('[data-ps]').forEach((b) => (b.hidden = Number(b.dataset.ps) !== n));
+    $('paback').hidden = n !== 2; $('panext').innerHTML = n === 1 ? `Prosegui ${ic('arrow')}` : n === 2 ? 'Attiva avviso' : 'Chiudi';
+    if (n === 2) { $('pasum').innerHTML = `<b>${esc(pa.i.t)}, ${esc(pa.i.c)}</b><br>Prezzo di partenza ${eur(pa.i)} · Saresti interessato a <b>€ ${fmt(paNum())}</b>`; $('paerr2').hidden = true; }
+  };
+  const openPA = (s) => { const i = BY[s]; if (!i) return; pa.i = i; pa.last = document.activeElement; pa.f.reset(); $('pap0').textContent = eur(i); $('pap').placeholder = 'es: ' + fmt(Math.round(i.p * 0.98 / 1000) * 1000); paDiff(); $('paerr1').hidden = true; pa.el.hidden = false; document.documentElement.classList.add('vm-open'); paGo(1); $('pap').focus({ preventScroll: true }); };
+  const closePA = () => { pa.el.hidden = true; document.documentElement.classList.remove('vm-open'); if (pa.last && pa.last.focus) pa.last.focus({ preventScroll: true }); };
+  $('pap').addEventListener('input', () => { const v = paNum(); $('pap').value = v ? fmt(v) : ''; paDiff(); $('paerr1').hidden = true; });
+  $('paback').addEventListener('click', () => paGo(1));
+  document.addEventListener('click', (e) => { const b = e.target.closest('[data-pa]'); if (b) { e.preventDefault(); openPA(b.dataset.pa); return; } if (e.target.closest('[data-pclose]')) closePA(); });
+  document.addEventListener('keydown', (e) => { if (!pa.el.hidden && e.key === 'Escape') closePA(); });
+  pa.f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (pa.step === 1) { const v = paNum(); if (!v || v >= pa.i.p) { $('paerr1').hidden = false; return; } paGo(2); return; }
+    if (pa.step === 3) { closePA(); return; }
+    const d = Object.fromEntries(new FormData(pa.f)), err = $('paerr2');
+    const bad = !String(d.nome || '').trim() ? 'Scrivi nome e cognome.' : String(d.telefono || '').replace(/\D/g, '').length < 8 ? 'Controlla il numero di telefono.' : (d.email && !/^\S+@\S+\.\S+$/.test(d.email)) ? "Controlla l'indirizzo email." : '';
+    if (bad) { err.textContent = bad; err.hidden = false; return; }
+    const msg = `Avviso prezzo dal sito\nImmobile: ${pa.i.t}, ${pa.i.c} (Rif. ${pa.i.rif})\nPrezzo di partenza: ${eur(pa.i)}\nPrezzo a cui è interessato: € ${fmt(paNum())} (${$('papc').textContent})\nNome: ${d.nome}\nTelefono: ${d.telefono}${d.email ? '\nEmail: ' + d.email : ''}`;
+    let sent = null;
+    try { $('panext').disabled = true; sent = await sendMail('Avviso prezzo ' + pa.i.rif + ' - ' + pa.i.c, msg, d); } catch (x) { err.textContent = 'Non siamo riusciti a inviare la richiesta. Riprova tra poco.'; err.hidden = false; $('panext').disabled = false; return; }
+    $('panext').disabled = false;
+    $('paokt').innerHTML = sent ? `Grazie ${esc(d.nome)}: se il prezzo scende ti avvisiamo noi. L'agenzia di ${esc(SEDE[pa.i.sede].c)} ha anche il prezzo che ti interessa e potrà contattarti.` : `Sul sito definitivo l'avviso arriva in agenzia per email. In questa bozza puoi mandarlo su WhatsApp.<br><a class="btn wa" style="margin-top:14px" href="${wa(msg)}" target="_blank" rel="noopener">${ic('wa')}Invia su WhatsApp</a>`;
+    paGo(3);
+  });
   // IMMOBILI OFF MARKET
   $('offform').addEventListener('submit', (e) => {
     e.preventDefault(); const f = e.target; if (!valid(f)) { $('offerr').hidden = false; return; } $('offerr').hidden = true;
@@ -1973,7 +2020,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     'immobili-commerciali': ['Immobili commerciali e attività · Caseitalia', 'Locali commerciali, negozi e attività avviate in vendita e in affitto con Caseitalia.'],
     'immobili-prestigio': ['Immobili di prestigio · Caseitalia', 'Ville, cascine e attici di pregio in vendita con Caseitalia nella zona ovest di Torino.'],
     'immobili-costruzioni': ['Nuove costruzioni · Caseitalia', 'Case di nuova costruzione in classe energetica alta, in vendita con Caseitalia.'],
-    'immobili-off-market': ['Immobili off market · Caseitalia', 'Case in vendita e in affitto in modo riservato, non pubblicate online: dicci cosa cerchi e le agenzie Caseitalia te le propongono per prime.'],
+    'immobili-off-market': ['Immobili off market · Caseitalia', 'Immobili non ancora pubblicati, senza foto o seguiti con altre agenzie: dicci cosa cerchi e le agenzie Caseitalia te li propongono per prime.'],
     comprare: ['Comprare casa · Caseitalia', 'Come Caseitalia ti accompagna nell’acquisto della casa, dalla ricerca al rogito.'],
     'lascia-richiesta': ['Lascia una richiesta · Caseitalia', 'Dicci che casa cerchi o che immobile vuoi vendere: ti ricontatta l’agenzia Caseitalia più vicina.'],
     contatti: ['Contatti · Caseitalia', 'Indirizzi, telefoni, email e orari delle agenzie Caseitalia di Rosta, Rivoli, Alpignano e Ivrea.'],

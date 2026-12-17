@@ -19,7 +19,7 @@
     'immobili-commerciali': ['Immobili commerciali e attività · Caseitalia', 'Locali commerciali, negozi e attività avviate in vendita e in affitto con Caseitalia.'],
     'immobili-prestigio': ['Immobili di prestigio · Caseitalia', 'Ville, cascine e attici di pregio in vendita con Caseitalia nella zona ovest di Torino.'],
     'immobili-costruzioni': ['Nuove costruzioni · Caseitalia', 'Case di nuova costruzione in classe energetica alta, in vendita con Caseitalia.'],
-    'immobili-off-market': ['Immobili off market · Caseitalia', 'Case in vendita e in affitto in modo riservato, non pubblicate online: dicci cosa cerchi e le agenzie Caseitalia te le propongono per prime.'],
+    'immobili-off-market': ['Immobili off market · Caseitalia', 'Immobili non ancora pubblicati, senza foto o seguiti con altre agenzie: dicci cosa cerchi e le agenzie Caseitalia te li propongono per prime.'],
     comprare: ['Comprare casa · Caseitalia', 'Come Caseitalia ti accompagna nell’acquisto della casa, dalla ricerca al rogito.'],
     'lascia-richiesta': ['Lascia una richiesta · Caseitalia', 'Dicci che casa cerchi o che immobile vuoi vendere: ti ricontatta l’agenzia Caseitalia più vicina.'],
     contatti: ['Contatti · Caseitalia', 'Indirizzi, telefoni, email e orari delle agenzie Caseitalia di Rosta, Rivoli, Alpignano e Ivrea.'],

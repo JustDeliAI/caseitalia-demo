@@ -91,7 +91,7 @@ with sync_playwright() as pw:
     pg.goto(B + "/immobile/trilocale-rosta/"); pg.wait_for_timeout(400)
     pg.locator("#item [data-visit]").first.click(); pg.wait_for_timeout(300)
     pg.locator("#vmnext").click(); pg.wait_for_timeout(200)
-    pg.locator("#vmf [name=nome]").fill("Anna Bianchi"); pg.locator("#vmf [name=telefono]").fill("3337654321"); pg.locator("#vmf [name=privacy]").check()
+    pg.locator("#vmf [name=nome]").fill("Anna Bianchi"); pg.locator("#vmf [name=telefono]").fill("3337654321")
     before = len(sent); pg.locator("#vmnext").click(); pg.wait_for_timeout(600)
     ok(len(sent) == before + 1 and "TEST" in sent[-1][1] and "Rif." in sent[-1][1], "richiesta visita inviata")
     ok(pg.locator("#vmwa").is_hidden(), "visita: niente WhatsApp dopo invio riuscito")

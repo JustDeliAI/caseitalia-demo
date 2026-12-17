@@ -859,7 +859,6 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
         <section class="sec" id="s-mut"><h2>Calcola mutuo</h2><div class="calc"><label class="f">Importo del mutuo (€)<input id="mi" type="number" inputmode="numeric" min="10000" step="1000" value="96000"></label><label class="f">Durata<select id="md"><option value="10">10 anni</option><option value="15">15 anni</option><option value="20">20 anni</option><option value="25" selected="">25 anni</option><option value="30">30 anni</option></select></label><label class="f">Tasso annuo (%)<input id="mt" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="3.2"></label></div><div class="rata"><span>Rata mensile indicativa</span><b id="mr">€ 465/mese</b></div><p class="note" style="margin-top:8px">Calcolo indicativo. Per una proposta vera ti mettiamo in contatto con i nostri consulenti mutui.</p></section>
       </div>
       <aside class="box cbox">
-        <div class="who"><span class="pin" style="margin:0;flex:none;--c:#005A87"><svg class="i"><use href="#i-pin"></use></svg></span><span><b>Caseitalia Rivoli</b><span>Via Fratelli Piol 59b</span><a class="cb-ag" href="/agenzie/rivoli/">Scheda agenzia</a></span></div>
         <button class="btn" type="button" id="cbtel" data-tel="011 954 0967"><svg class="i"><use href="#i-phone"></use></svg>Mostra telefono</button>
         <form class="cf" id="cform" novalidate="">
           <b class="cf-h">Richiedi maggiori informazioni</b>
@@ -1132,14 +1131,6 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
 <!-- IMMOBILI OFF MARKET: come gli "immobili segreti" di immobiliare.it -->
 <main id="view-offm" hidden="">
   <div class="banner" style="background-image:url(/img/villa-villarbasse-2.webp)"><div class="wrap"><h1>Immobili off market</h1><p class="crumbs"><a href="/">Home</a> › <a href="/immobili/">Immobili</a> › <span>Immobili off market</span></p></div></div>
-  <div class="wrap band" style="padding-bottom:0">
-    <div class="ttl"><h2>Le case che non trovi online</h2><p>Oltre agli annunci pubblicati, conosciamo molti immobili che sul sito non ci sono ancora. Se ci dici cosa cerchi, te li proponiamo noi.</p></div>
-    <div class="perks">
-      <div><span class="ico"><svg class="i"><use href="#i-pen"></use></svg></span><b>Incarichi in arrivo</b><p>Case per cui stiamo per ricevere l'incarico di vendita: le conosciamo già, ma non sono ancora pubblicate.</p></div>
-      <div><span class="ico"><svg class="i"><use href="#i-house"></use></svg></span><b>Con altre agenzie</b><p>Immobili seguiti da agenzie con cui collaboriamo: te li facciamo vedere noi, senza che tu debba cercarli altrove.</p></div>
-      <div><span class="ico"><svg class="i"><use href="#i-photo"></use></svg></span><b>Senza foto</b><p>Case in vendita che non hanno ancora foto o annuncio online. E se quello che cerchi non c'è ancora, lo cerchiamo per te.</p></div>
-    </div>
-  </div>
   <div class="wrap band">
     <div class="sell offm">
       <div>
@@ -1699,7 +1690,6 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
         ${i.k === 'vendita' ? `<section class="sec" id="s-mut"><h2>Calcola mutuo</h2><div class="calc"><label class="f">Importo del mutuo (€)<input id="mi" type="number" inputmode="numeric" min="10000" step="1000" value="${Math.round(i.p * 0.8 / 1000) * 1000}"></label><label class="f">Durata<select id="md"><option value="10">10 anni</option><option value="15">15 anni</option><option value="20">20 anni</option><option value="25" selected>25 anni</option><option value="30">30 anni</option></select></label><label class="f">Tasso annuo (%)<input id="mt" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="3.2"></label></div><div class="rata"><span>Rata mensile indicativa</span><b id="mr"></b></div><p class="note" style="margin-top:8px">Calcolo indicativo. Per una proposta vera ti mettiamo in contatto con i nostri consulenti mutui.</p></section>` : ''}
       </div>
       <aside class="box cbox">
-        <div class="who"><span class="pin" style="margin:0;flex:none;--c:${se.col}">${ic('pin')}</span><span><b>Caseitalia ${esc(se.c)}</b><span>${esc(se.a)}</span><a class="cb-ag" href="#agenzia-${esc(i.sede)}">Scheda agenzia</a></span></div>
         <button class="btn" type="button" id="cbtel" data-tel="${esc(se.t)}">${ic('phone')}Mostra telefono</button>
         <form class="cf" id="cform" novalidate>
           <b class="cf-h">Richiedi maggiori informazioni</b>

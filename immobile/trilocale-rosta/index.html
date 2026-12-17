@@ -652,6 +652,9 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
 .cb-rif{margin-left:auto;font-size:13px;color:var(--mute)}
 @media(max-height:1060px){.cbox{position:static}}
 @media(max-width:420px){.cf2{grid-template-columns:1fr}}
+.cf-priv{margin:0;font-size:12.5px;color:var(--mute)}
+.cf-sub{margin:-4px 0 0;font-size:14px;color:var(--soft)}
+#cbpa[aria-pressed=true]{background:#FFF4E8;border-color:var(--orange);color:var(--oranged)}
 /* planimetria */
 .plan{max-width:640px}
 .pl-tabs{display:inline-flex;padding:4px;border-radius:999px;background:var(--alt);margin-bottom:12px}
@@ -698,7 +701,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   <symbol id="i-arch" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6M3.5 3.5l3 3M8 3l-2 2"></path></symbol>
   <symbol id="i-pen" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 18l1-3 4-4 2 2-4 4z"></path></symbol>
   <symbol id="i-gavel" viewBox="0 0 24 24"><path d="m13 4 7 7M11 6l7 7M12.5 5.5l-4 4 6 6 4-4M9 13l-6 6M3 21h9"></path></symbol>
-  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"></path></symbol><symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"></circle><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="18.5" r="2.5"></circle><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"></path></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0"></path></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2.5"></path></symbol><symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"></circle><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="18.5" r="2.5"></circle><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"></path></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></symbol>
   <symbol id="i-l" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"></path></symbol>
   <symbol id="i-r" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></symbol>
   <symbol id="i-photo" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 15l5-4 4 3 3-2 6 5"></path></symbol>
@@ -855,17 +858,28 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
           <label class="f">Messaggio<textarea name="messaggio" rows="3" required="">Mi interessa questo immobile, vorrei avere maggiori informazioni.</textarea></label>
           <div class="cf2"><label class="f">Nome e cognome<input name="nome" autocomplete="name" required=""></label><label class="f">Telefono<input name="telefono" type="tel" autocomplete="tel" required=""></label></div>
           <label class="f">Email<input name="email" type="email" autocomplete="email"></label>
-          <label class="check"><input type="checkbox" name="privacy" required=""><span>Ho letto l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</span></label>
           <button class="btn pri" type="submit"><svg class="i"><use href="#i-mail"></use></svg>Invia messaggio</button>
-          <p class="err" id="cferr" role="alert" hidden="">Scrivi nome e telefono e accetta l'informativa.</p>
+          <p class="cf-priv">Inviando accetti l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</p>
+          <p class="err" id="cferr" role="alert" hidden="">Scrivi nome e telefono.</p>
           <div class="ok" id="cfok" hidden=""></div>
         </form>
         <div class="cb-or"><span>oppure</span></div>
         <button class="btn or" type="button" data-visit="trilocale-rosta"><svg class="i"><use href="#i-cal"></use></svg>Richiedi visita</button>
         <a class="btn wa" href="https://wa.me/393478512005?text=Buongiorno%2C%20vi%20scrivo%20dal%20sito%20per%20l'immobile%20Rif.%20001-ROSTA179%3A%20Trilocale%20ristrutturato%20a%20Rosta%20(%E2%82%AC%20179.000).%20Vorrei%20avere%20informazioni." target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"></use></svg>Scrivi su WhatsApp</a>
-        <div class="cb-foot"><button class="hl" type="button" data-save="trilocale-rosta" aria-pressed="false" aria-label="Salva Trilocale ristrutturato"><svg class="i"><use href="#i-heart"></use></svg><span class="lbl">Salva</span></button><button class="hl" type="button" id="cbshare"><svg class="i"><use href="#i-share"></use></svg><span class="lbl">Condividi</span></button><span class="cb-rif">Rif. 001-ROSTA179</span></div>
+        <div class="cb-foot"><button class="hl" type="button" data-save="trilocale-rosta" aria-pressed="false" aria-label="Salva Trilocale ristrutturato"><svg class="i"><use href="#i-heart"></use></svg><span class="lbl">Salva</span></button><button class="hl" type="button" id="cbshare"><svg class="i"><use href="#i-share"></use></svg><span class="lbl">Condividi</span></button><button class="hl" type="button" id="cbpa" aria-expanded="false" aria-controls="pform"><svg class="i"><use href="#i-bell"></use></svg><span class="lbl">Avviso prezzo</span></button></div>
+        <form class="cf pa" id="pform" novalidate="" hidden="">
+          <b class="cf-h">Avvisami se il prezzo cambia</b>
+          <p class="cf-sub">Ti scriviamo noi se il prezzo di questo immobile scende.</p>
+          <label class="f">Email<input name="email" type="email" autocomplete="email" required=""></label>
+          <button class="btn pri" type="submit"><svg class="i"><use href="#i-bell"></use></svg>Attiva l'avviso</button>
+          <p class="cf-priv">Attivando l'avviso accetti l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</p>
+          <p class="err" id="pferr" role="alert" hidden="">Scrivi un indirizzo email valido.</p>
+          <div class="ok" id="pfok" hidden=""></div>
+        </form>
+        <span class="cb-rif">Rif. 001-ROSTA179</span>
       </aside></div>
-      <div class="ttl" style="margin-top:64px"><h2>Immobili simili</h2></div><div class="grid2"><article class="lc">
+      <a class="offb" style="margin-top:56px" href="/immobili/off-market/"><span class="ico"><svg class="i"><use href="#i-lock"></use></svg></span><span><b>Cerchi un immobile simile?</b><span>Non tutte le case sono online: alcuni proprietari vendono in modo riservato. Dicci cosa cerchi e ti proponiamo i nostri immobili off market.</span></span><svg class="i"><use href="#i-arrow"></use></svg></a>
+      <div class="ttl" style="margin-top:56px"><h2>Immobili simili</h2></div><div class="grid2"><article class="lc">
     <div class="lph"><div class="ph"><div class="sc"><a href="/immobile/villa-moderna-rosta/" tabindex="-1"><img src="/img/villa-moderna-rosta-1.webp" alt="Villa moderna in classe A a Rosta, foto 1" loading="lazy" width="1200" height="900"></a><a href="/immobile/villa-moderna-rosta/" tabindex="-1"><img src="/img/villa-moderna-rosta-2.webp" alt="Villa moderna in classe A a Rosta, foto 2" loading="lazy" width="1200" height="900"></a><a href="/immobile/villa-moderna-rosta/" tabindex="-1"><img src="/img/villa-moderna-rosta-3.webp" alt="Villa moderna in classe A a Rosta, foto 3" loading="lazy" width="1200" height="900"></a></div>
       <span class="cnt">1/3</span></div>
       <div class="thumbs"><img src="/img/villa-moderna-rosta-1.webp" alt="" loading="lazy" data-th="0"><img src="/img/villa-moderna-rosta-2.webp" alt="" loading="lazy" data-th="1"><img src="/img/villa-moderna-rosta-3.webp" alt="" loading="lazy" data-th="2"></div></div>
@@ -1660,17 +1674,28 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
           <label class="f">Messaggio<textarea name="messaggio" rows="3" required>Mi interessa questo immobile, vorrei avere maggiori informazioni.</textarea></label>
           <div class="cf2"><label class="f">Nome e cognome<input name="nome" autocomplete="name" required></label><label class="f">Telefono<input name="telefono" type="tel" autocomplete="tel" required></label></div>
           <label class="f">Email<input name="email" type="email" autocomplete="email"></label>
-          <label class="check"><input type="checkbox" name="privacy" required><span>Ho letto l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</span></label>
           <button class="btn pri" type="submit">${ic('mail')}Invia messaggio</button>
-          <p class="err" id="cferr" role="alert" hidden>Scrivi nome e telefono e accetta l'informativa.</p>
+          <p class="cf-priv">Inviando accetti l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</p>
+          <p class="err" id="cferr" role="alert" hidden>Scrivi nome e telefono.</p>
           <div class="ok" id="cfok" hidden></div>
         </form>
         <div class="cb-or"><span>oppure</span></div>
         <button class="btn or" type="button" data-visit="${esc(i.s)}">${ic('cal')}Richiedi visita</button>
         <a class="btn wa" href="${waItem(i, 'Vorrei avere informazioni.')}" target="_blank" rel="noopener">${ic('wa')}Scrivi su WhatsApp</a>
-        <div class="cb-foot">${heart(i, 'hl').replace('</button>', '<span class="lbl">' + (isSaved(i.s) ? 'Salvata' : 'Salva') + '</span></button>')}<button class="hl" type="button" id="cbshare">${ic('share')}<span class="lbl">Condividi</span></button><span class="cb-rif">Rif. ${esc(i.rif)}</span></div>
+        <div class="cb-foot">${heart(i, 'hl').replace('</button>', '<span class="lbl">' + (isSaved(i.s) ? 'Salvata' : 'Salva') + '</span></button>')}<button class="hl" type="button" id="cbshare">${ic('share')}<span class="lbl">Condividi</span></button><button class="hl" type="button" id="cbpa" aria-expanded="false" aria-controls="pform">${ic('bell')}<span class="lbl">Avviso prezzo</span></button></div>
+        <form class="cf pa" id="pform" novalidate hidden>
+          <b class="cf-h">Avvisami se il prezzo cambia</b>
+          <p class="cf-sub">Ti scriviamo noi se il prezzo di questo immobile scende.</p>
+          <label class="f">Email<input name="email" type="email" autocomplete="email" required></label>
+          <button class="btn pri" type="submit">${ic('bell')}Attiva l'avviso</button>
+          <p class="cf-priv">Attivando l'avviso accetti l'<a href="/privacy/" target="_blank" rel="noopener">informativa sulla privacy</a>.</p>
+          <p class="err" id="pferr" role="alert" hidden>Scrivi un indirizzo email valido.</p>
+          <div class="ok" id="pfok" hidden></div>
+        </form>
+        <span class="cb-rif">Rif. ${esc(i.rif)}</span>
       </aside></div>
-      <div class="ttl" style="margin-top:64px"><h2>Immobili simili</h2></div><div class="grid2">${altri.map((x) => card(x)).join('')}</div>`;
+      <a class="offb" style="margin-top:56px" href="#immobili-off-market"><span class="ico">${ic('lock')}</span><span><b>Cerchi un immobile simile?</b><span>Non tutte le case sono online: alcuni proprietari vendono in modo riservato. Dicci cosa cerchi e ti proponiamo i nostri immobili off market.</span></span>${ic('arrow')}</a>
+      <div class="ttl" style="margin-top:56px"><h2>Immobili simili</h2></div><div class="grid2">${altri.map((x) => card(x)).join('')}</div>`;
     $('mbar').innerHTML = `${heart(i)}<a class="ab ic" href="${tel(se.t)}" aria-label="Chiama l'agenzia">${ic('phone')}</a><button class="ab" type="button" data-visit="${esc(i.s)}">${ic('cal')}Visita</button><a class="ab w" href="${waItem(i, 'Vorrei avere informazioni.')}" target="_blank" rel="noopener">${ic('wa')}WhatsApp</a>`;
     $('mos').addEventListener('click', (e) => { const b = e.target.closest('[data-ph]'); if (b) openLB(i, Number(b.dataset.ph)); });
     $('item').querySelector('.dnav').addEventListener('click', (e) => { const a = e.target.closest('[data-to]'); if (a) { e.preventDefault(); const t = $(a.dataset.to); if (t) t.scrollIntoView({ behavior: 'smooth' }); } });
@@ -1679,6 +1704,13 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     setTimeout(() => itemMap($('dmap'), i), 0);
     $('cbtel').addEventListener('click', (e) => { const b = e.currentTarget, t = b.dataset.tel; b.outerHTML = `<a class="btn" href="${tel(t)}">${ic('phone')}Chiama ${esc(t)}</a>`; }, { once: true });
     $('cbshare').addEventListener('click', async () => { const u = location.href, b = $('cbshare'); try { if (navigator.share) { await navigator.share({ title: i.t + ' ' + aC(i.c), url: u }); return; } await navigator.clipboard.writeText(u); b.querySelector('.lbl').textContent = 'Link copiato'; setTimeout(() => { b.querySelector('.lbl').textContent = 'Condividi'; }, 2200); } catch (x) {} });
+    $('cbpa').addEventListener('click', () => { const f = $('pform'), b = $('cbpa'); f.hidden = !f.hidden; b.setAttribute('aria-expanded', String(!f.hidden)); b.setAttribute('aria-pressed', String(!f.hidden)); if (!f.hidden) f.elements.email.focus(); });
+    $('pform').addEventListener('submit', (e) => {
+      e.preventDefault(); const f = e.target, d = Object.fromEntries(new FormData(f));
+      if (!/^\S+@\S+\.\S+$/.test(d.email || '')) { $('pferr').hidden = false; return; } $('pferr').hidden = true;
+      const msg = `Avviso prezzo dal sito\nImmobile: ${i.t}, ${i.c} (Rif. ${i.rif}, ${eur(i)})\nAvvisare se il prezzo scende: ${d.email}`;
+      submitTo(f, $('pferr'), $('pfok'), '', 'Avviso prezzo ' + i.rif + ' - ' + i.c, msg, 'richiesta di avviso', { nome: '', email: d.email });
+    });
     $('cform').addEventListener('submit', (e) => {
       e.preventDefault(); const f = e.target; if (!valid(f)) { $('cferr').hidden = false; return; } $('cferr').hidden = true;
       const d = Object.fromEntries(new FormData(f));
@@ -1853,7 +1885,7 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
   const TIPC = { 'Abitativo': ['Appartamento', 'Attico', 'Villa', 'Villa a schiera', 'Casa indipendente', 'Semindipendente', 'Loft'], 'Non abitativo': ['Locale commerciale', 'Ufficio', 'Capannone / Fondo', 'Garage / Posto auto'], 'Attività commerciale': ['Bar', 'Ristorante', 'Tabaccheria, edicola, giochi', 'Artigianale', 'Altro'], 'Terreni': ['Terreno edificabile', 'Terreno agricolo'] };
   const setTip = () => { $('rqtipo').innerHTML = TIPC[$('rqcat').value].map((t) => `<option>${esc(t)}</option>`).join(''); };
   $('rqcat').addEventListener('change', setTip); setTip();
-  const okBox = (box, nome, msg, what, sent) => { box.hidden = false; box.innerHTML = sent ? `<b style="font-size:18px">Grazie ${esc(nome)}, abbiamo ricevuto la tua ${what}.</b><p style="margin:8px 0 0">Ti ricontattiamo al più presto. Se hai fretta, scrivici anche su <a href="${wa(msg)}" target="_blank" rel="noopener">WhatsApp</a>.</p>` : `<b style="font-size:18px">Grazie ${esc(nome)}, abbiamo la tua ${what}.</b><p style="margin:8px 0 14px">Sul sito definitivo arriva in agenzia per email e ti ricontattiamo noi. In questa bozza puoi inviarla su WhatsApp.</p><a class="btn wa" href="${wa(msg)}" target="_blank" rel="noopener">${ic('wa')}Invia su WhatsApp</a>`; };
+  const okBox = (box, nome, msg, what, sent) => { box.hidden = false; box.innerHTML = sent ? `<b style="font-size:18px">Grazie${nome ? ' ' + esc(nome) : ''}, abbiamo ricevuto la tua ${what}.</b><p style="margin:8px 0 0">Ti ricontattiamo al più presto. Se hai fretta, scrivici anche su <a href="${wa(msg)}" target="_blank" rel="noopener">WhatsApp</a>.</p>` : `<b style="font-size:18px">Grazie${nome ? ' ' + esc(nome) : ''}, abbiamo la tua ${what}.</b><p style="margin:8px 0 14px">Sul sito definitivo arriva in agenzia per email e ti ricontattiamo noi. In questa bozza puoi inviarla su WhatsApp.</p><a class="btn wa" href="${wa(msg)}" target="_blank" rel="noopener">${ic('wa')}Invia su WhatsApp</a>`; };
   // invio con conferma o errore; senza chiave ricade su WhatsApp
   const submitTo = async (f, errEl, box, nome, subject, msg, what, d) => {
     busy(f, true); let sent = null;

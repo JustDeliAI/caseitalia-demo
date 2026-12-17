@@ -414,14 +414,14 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
 .dpr{text-align:right}
 .dpr b{display:block;font-size:clamp(26px,3vw,34px)}
 .dpr span{color:var(--mute);font-size:14px}
-.mwrap{position:relative}
-.mosaic{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:6px;height:clamp(300px,42vw,500px);border-radius:16px;overflow:hidden}
+.mwrap{position:relative;margin-bottom:22px}
+.mosaic{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:6px;height:clamp(300px,36vw,460px);border-radius:16px;overflow:hidden}
 .mosaic .mb{padding:0;border:0;cursor:zoom-in;background:var(--alt);overflow:hidden}
 .mosaic .mb:first-child{grid-row:1/3}
 .mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .mosaic .mb:hover img{transform:scale(1.03)}
 .allph{position:absolute;right:14px;bottom:14px;z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;border:0;background:#fff;font:500 14px Roboto,sans-serif;cursor:pointer;box-shadow:0 2px 10px #0002}
-.dgrid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:44px;margin-top:26px;align-items:start}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:32px;margin-top:22px;align-items:start}
 .hl{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--love);background:#fff;font:500 15px Roboto,sans-serif;color:var(--love);cursor:pointer}
 .fbar{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
 .fbar li{display:flex;align-items:center;gap:10px;padding:10px 16px 10px 12px;border-radius:12px;background:var(--alt)}
@@ -1577,8 +1577,8 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
     const fb = [['rooms', i.l, i.l === 1 ? 'locale' : 'locali'], ['area', i.mq + ' m²', 'superficie'], ['bed', i.cam, i.cam === 1 ? 'camera' : 'camere'], ['bath', i.b, i.b === 1 ? 'bagno' : 'bagni'], ['stairs', i.pi, 'piano']];
     $('item').innerHTML = `
       <div class="dhead"><div><p class="rif" style="margin:0 0 6px"><a href="#immobili" style="text-decoration:none;color:var(--blue)">‹ Torna agli immobili</a> · Rif. ${esc(i.rif)}</p><h1>${esc(i.t)}</h1><p class="loc" style="margin:6px 0 0">${ic('pin', 'width:17px;height:17px')}${esc(i.c)}${i.z ? ', ' + esc(i.z) : ''} (TO)</p></div><div class="dpr"><b>${eur(i)}</b>${pmq ? `<span>${pmq}</span>` : ''}</div></div>
-      <div class="mwrap" id="mos"><div class="mosaic">${[1, 2, 3].map((n) => `<button class="mb" type="button" data-ph="${n - 1}" aria-label="Apri la foto ${n}"><img src="${ph(i, n)}" alt="${esc(i.t)}, foto ${n}" width="1200" height="900"></button>`).join('')}</div><button class="allph" type="button" data-ph="0">${ic('photo', 'width:17px;height:17px')}Vedi le 3 foto</button></div>
       <div class="dgrid"><div>
+      <div class="mwrap" id="mos"><div class="mosaic">${[1, 2, 3].map((n) => `<button class="mb" type="button" data-ph="${n - 1}" aria-label="Apri la foto ${n}"><img src="${ph(i, n)}" alt="${esc(i.t)}, foto ${n}" width="1200" height="900"></button>`).join('')}</div><button class="allph" type="button" data-ph="0">${ic('photo', 'width:17px;height:17px')}Vedi le 3 foto</button></div>
         <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><ul class="fbar">${fb.filter(([, b]) => b !== 0).map(([n, b, l]) => `<li>${ic(n)}<span><b>${esc(b)}</b><span>${esc(l)}</span></span></li>`).join('')}<li class="${i.can ? '' : 'no'}">${ic('cellar')}<span><b>${i.can ? 'Sì' : 'No'}</b><span>cantina</span></span></li><li class="${i.box || i.pa ? '' : 'no'}">${ic('garage')}<span><b>${esc(i.box || (i.pa ? 'Posto auto' : 'No'))}</b><span>garage</span></span></li></ul></div>
         <nav class="dnav" aria-label="Sezioni dell'annuncio"><a href="#" data-to="s-desc">Descrizione</a><a href="#" data-to="s-car">Caratteristiche</a><a href="#" data-to="s-plan">Planimetria</a><a href="#" data-to="s-costi">Costi</a><a href="#" data-to="s-en">Energia</a><a href="#" data-to="s-map">Mappa</a><a href="#" data-to="s-mut">Calcola mutuo</a></nav>
         <section class="sec" id="s-desc"><h2>Descrizione</h2><p>${esc(i.d)}</p></section>
@@ -1590,7 +1590,6 @@ footer a.fm{text-decoration:none;border-bottom:1px solid #ffffff59}
         ${i.k === 'vendita' ? `<section class="sec" id="s-mut"><h2>Calcola mutuo</h2><div class="calc"><label class="f">Importo del mutuo (€)<input id="mi" type="number" inputmode="numeric" min="10000" step="1000" value="${Math.round(i.p * 0.8 / 1000) * 1000}"></label><label class="f">Durata<select id="md"><option value="10">10 anni</option><option value="15">15 anni</option><option value="20">20 anni</option><option value="25" selected>25 anni</option><option value="30">30 anni</option></select></label><label class="f">Tasso annuo (%)<input id="mt" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="3.2"></label></div><div class="rata"><span>Rata mensile indicativa</span><b id="mr"></b></div><p class="note" style="margin-top:8px">Calcolo indicativo. Per una proposta vera ti mettiamo in contatto con i nostri consulenti mutui.</p></section>` : ''}
       </div>
       <aside class="box cbox">
-        <p class="cb-t">Contatta l'inserzionista</p>
         <div class="who"><span class="pin" style="margin:0;flex:none;--c:${se.col}">${ic('pin')}</span><span><b>Caseitalia ${esc(se.c)}</b><span>${esc(se.a)}</span><a class="cb-ag" href="#agenzia-${esc(i.sede)}">Scheda agenzia</a></span></div>
         <button class="btn" type="button" id="cbtel" data-tel="${esc(se.t)}">${ic('phone')}Mostra telefono</button>
         <form class="cf" id="cform" novalidate>

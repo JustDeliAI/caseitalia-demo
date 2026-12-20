@@ -171,7 +171,7 @@ with sync_playwright() as pw:
     pg.wait_for_timeout(600)
     pg.screenshot(path=str(OUT / "img" / "logo.png"), omit_background=True)
     pg.set_viewport_size({"width": 192, "height": 192})
-    pg.set_content(f"<html><body style='margin:0;background:transparent'><svg width='192' height='192' viewBox='-2 -4 99 99'>{logo}</svg></body></html>")
+    pg.set_content(f"<html><body style='margin:0;background:transparent'><svg width='192' height='192' viewBox='0 -18 128 128'>{logo}</svg></body></html>")
     pg.screenshot(path=str(OUT / "img" / "favicon.png"), omit_background=True)
     pg.set_viewport_size({"width": 1200, "height": 630})
     pg.set_content(f"""<html><head>{fonts}</head><body style="margin:0;width:1200px;height:630px;background:url({BASE}/img/h-torino-mole.webp) center 40%/cover;font-family:Roboto">
